@@ -78,3 +78,19 @@ Standing permission from Dylan – post posts.json entries Mon/Wed/Fri, max 1 fe
 5. HARD RULE (Dylan, 29 Nov): never share to Dylan's personal Facebook. Auto-share was switched OFF in Accounts Centre on 29 Nov (posts and stories). Before Share, check "Share to → Dylan White / Facebook" is OFF; if it shows on, switch it off ("Don't share this post"). If unsure, don't post – tell Dylan.
 6. Share, wait for "Your post has been shared", confirm it tops the profile grid, then set `posted` + `url` in posts.json, commit and push.
 Known limit: screenshot route gives ~500px-wide slides. If quality complaints arise, move to the Meta Content Publishing API.
+
+## Story with a clickable link sticker (proven 29 Nov 2026) – do this for EVERY feed post and Reel
+Why: Instagram only allows free clickable links in Stories. Each post gets a matching Story pointing at its guide.
+Setup (done 29 Nov): Facebook Page "The Rented Nest" (id 61597237133331) created by Dylan's approval and connected to @therentednestonline in a "The Rented Nest" business portfolio. Meta Business Suite: business_id 2527886174287701, asset_id 1486599834540877.
+1. Make the Story: `python3 tools/make_ig.py --story <slug>` → static/social/<week>/<slug>/story.png (1080x1920; centre band left clear for the sticker). Build, push, wait until the PNG is live.
+2. Claude in Chrome → https://business.facebook.com/latest/home?asset_id=1486599834540877&business_id=2527886174287701 → **Create story**. Close any promo popups (never "Invite friends").
+3. "Share to": untick **The Rented Nest** Facebook Page so only **therentednestonline** (Instagram) is ticked. Facebook Page posting isn't covered by Dylan's standing permission.
+4. Attach the full-size file with the relay (Business Suite blocks fetching our site, and the screenshot route gives a landscape image):
+   a. JS in the Business Suite tab: listen for `message` events with `data.kind==='rn-files'` and save `data.files` as File objects in `window.__rnfiles`; add a temporary fixed button whose onclick does `window.open('https://therentednest.co.uk/tools/relay.html?src=/social/<week>/<slug>/story.png?v='+Date.now(),'rnrelay','popup,width=400,height=300')`.
+   b. Real-click that button (popups need a real click). Check `window.__rnfiles` holds the file, then remove the button.
+   c. Patch `HTMLInputElement.prototype.click` and `.showPicker`: for file inputs, set `this.files` from `window.__rnfiles` (via DataTransfer), dispatch input and change, and return without opening the OS dialog.
+   d. Real-click **Add photo/video**. One 1080 × 1920 item should appear (remove any duplicate).
+5. Click **Edit** → **More stickers** → **Link**. Paste the guide URL with `?utm_source=instagram&utm_medium=story&utm_campaign=<slug>` and sticker text such as "See all the gifts" (25 chars max). Apply, then Apply. The sticker lands in the centre band under "Tap the link ↓" and can't be dragged, which is why the template leaves that band clear.
+6. Check the preview, then press **Share** (Share now). Verify it on instagram.com ("Your story" ring), and check the Accounts Centre auto-share to Dylan White is still OFF.
+7. Log it in posts.json (`story_posted` date) and in ops/reports/ops-daily.md.
+Reels (next to prove): Business Suite → Create reel accepts video. Try the same relay plus click-patch with reel.mp4. If it works, use it for Reels and a full-size carousel, and drop the low-res screenshot route.
