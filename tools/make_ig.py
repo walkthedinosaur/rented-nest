@@ -117,7 +117,9 @@ def end(p, a, b):
 
 
 def story(p, a, b):
-    """1080x1920 Story: cover (no swipe chip) in the top two-thirds, then a call to tap the Link sticker.
+    """1080x1920 Story built around a Link sticker. Business Suite drops the sticker at the image
+    centre (~y 960) and agents can't drag it, so the layout leaves that band clear:
+    headline card (top) -> "Tap the link" + arrow -> empty sticker band (~880-1040) -> photo panel.
     Safe zones: nothing important in the top 120px or bottom 250px (Instagram UI)."""
     bg = photo_css(p["photo"]) if p.get("photo") else f"background:{a};"
     hook = p.get("story_hook") or f"All {len(p['tips'])} ideas + the details in our full guide"
@@ -125,17 +127,16 @@ def story(p, a, b):
 body {{ height:1920px; background:#faf6ef; }}</style></head><body>
 <div style="width:1080px;height:1920px;position:relative;overflow:hidden;background:#faf6ef;">
   <div style="position:absolute;left:0;right:0;top:0;height:10px;background:linear-gradient(90deg,#ff5c8a 0 20%,#ffb627 20% 40%,#3d6bff 40% 60%,#c6f432 60% 80%,#8b5cf6 80%);"></div>
-  <div style="position:absolute;left:40px;right:40px;top:130px;height:1110px;border-radius:44px;{bg}box-shadow:14px 14px 0 {b};overflow:hidden;">
-    <div style="background:#faf6ef;margin:48px;padding:52px 52px 56px;border-radius:30px;border-bottom:12px solid {b};">
-      <div class="label" style="color:{b};font-size:26px;">{html.escape(p['label'])}</div>
-      <h1 style="font-size:{min(p.get('size', 96), 92)}px;margin-top:22px;">{html.escape(p['headline'])}</h1>
-      <p style="margin-top:22px;color:#6b665d;font-size:34px;">{html.escape(p['sub'])}</p>
-    </div>
+  <div style="position:absolute;left:60px;right:60px;top:140px;background:#fff;padding:48px 52px 52px;border-radius:34px;box-shadow:12px 12px 0 {b};">
+    <div class="label" style="color:{b};font-size:26px;">{html.escape(p['label'])}</div>
+    <h1 style="font-size:{min(p.get('size', 96), 84)}px;margin-top:20px;">{html.escape(p['headline'])}</h1>
+    <p style="margin-top:18px;color:#6b665d;font-size:32px;">{html.escape(p['sub'])}</p>
   </div>
-  <div style="position:absolute;left:70px;right:70px;top:1300px;text-align:center;">
-    <h2 style="font-size:84px;color:#1d1b3a;">Tap the link <span style="color:#ff5c8a;">↓</span></h2>
-    <p style="margin-top:16px;font-size:36px;line-height:1.3;color:#1d1b3a;font-weight:700;">{html.escape(hook)}</p>
+  <div style="position:absolute;left:60px;right:60px;top:700px;text-align:center;">
+    <h2 style="font-size:78px;color:#1d1b3a;">Tap the link <span style="color:#ff5c8a;">↓</span></h2>
+    <p style="margin-top:10px;font-size:34px;line-height:1.25;color:#1d1b3a;font-weight:700;">{html.escape(hook)}</p>
   </div>
+  <div style="position:absolute;left:40px;right:40px;top:1080px;height:600px;border-radius:44px;{bg}box-shadow:14px 14px 0 {b};"></div>
 </div></body></html>"""
 
 
