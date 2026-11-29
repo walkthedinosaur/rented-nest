@@ -63,3 +63,9 @@ Read ops/plan/growth-plan-2026q4.md every run – it sets pin volume, board grow
 - Approved so far: Beldray (116389, 5% – tag @Beldrayuk on social), Homebase (115142, 2%, 30-day cookie), Dimplex (130445), La Redoute (1496 – category URLs like laredoute.co.uk/pplp/100/75363/75509/cat-75514.aspx; its /lndng/ctlg.aspx?artcl= search pages mostly 404), Pro Breeze (19716, approved 2 Nov – probreeze.com/products/… and /collections/… URLs).
 - Rejected (don't reapply before ~20 guides + real traffic): Silentnight, Currys, Very, Robert Dyas, Not On The High Street.
 - Test one new link per retailer (it should land on the retailer page) before publishing.
+
+## Standing posting permission (Dylan, 29 Nov 2026)
+Dylan, in chat: "you have my permission to post to the website, Instagram and Pinterest on my behalf at an optimum rate for growth" – and he wants every manual step removed. So:
+- Website and Pinterest: publish and schedule without asking (as before), within the playbook rules and rates.
+- Instagram: agents may publish the prepared posts (ops/instagram/posts.json, Mon/Wed/Fri, max 1 feed post a day) from @therentednestonline without asking each time. Never post from Dylan's personal account (dylanwhite9058) – check the signed-in account first and stop if it isn't @therentednestonline. Never enter passwords.
+- Still Dylan's: spend, accepting terms, new accounts, passwords, comments/DMs to people, anything outside these three channels.
