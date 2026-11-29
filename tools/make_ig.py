@@ -133,10 +133,9 @@ body {{ height:1920px; background:#faf6ef; }}</style></head><body>
     </div>
   </div>
   <div style="position:absolute;left:70px;right:70px;top:1300px;text-align:center;">
-    <h2 style="font-size:84px;color:#1d1b3a;">Tap the link below <span style="color:#ff5c8a;">↓</span></h2>
+    <h2 style="font-size:84px;color:#1d1b3a;">Tap the link <span style="color:#ff5c8a;">↓</span></h2>
     <p style="margin-top:16px;font-size:36px;line-height:1.3;color:#1d1b3a;font-weight:700;">{html.escape(hook)}</p>
   </div>
-  <div style="position:absolute;left:220px;right:220px;top:1555px;height:110px;border:5px dashed #b9b4c9;border-radius:30px;display:flex;align-items:center;justify-content:center;color:#9a95ad;font:700 34px Inter,sans-serif;">place link sticker here</div>
 </div></body></html>"""
 
 
@@ -179,7 +178,7 @@ def main():
 def write_index(posts):
     """Phone page: newest week first; tap-and-hold to save each slide, caption in a box to copy."""
     blocks = []
-    for p in sorted(posts, key=lambda x: (x.get("posted", False), x.get("day", x["week"]))):
+    for p in sorted(posts, key=lambda x: (bool(x.get("posted", False)), x.get("day", x["week"]))):
         d = OUT / p["week"] / p["slug"]
         if not d.exists():
             continue
