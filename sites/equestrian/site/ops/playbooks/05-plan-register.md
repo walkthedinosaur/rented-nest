@@ -14,7 +14,7 @@ and register rows EQ-45 to EQ-48 there.
 | S-04 | Photos for all 12 launch guides + home collage: licence-checked download per 00, CREDITS.md updated, no broken images | OPERATOR | Wed 2 Dec 2026 | OPEN |
 | S-05 | Pre-publish check of every launch guide: links open (fix GS /de/ and ?page= URLs), prices dated, safety claims dated, "Ad" present, no invented facts | CONTENT | Wed 2 Dec 2026 | OPEN |
 | S-06 | Amazon tracking ID for the site (A5) → set AMAZON_TAG in build.py, rebuild | OPERATOR | after A5 | OPEN – BLOCKED on Dylan |
-| S-07 | Awin promotional space added (A4) → apply to Naylors, LeMieux, GS Equestrian, TRI (one yes covers all) and track in ops/awin-applications.md; add approved retailers to disclosure | CEO | after A4 | OPEN – BLOCKED on Dylan |
+| S-07 | Awin promotional space added (A4 – Dylan said yes 29 Nov) → apply to Naylors, LeMieux, GS Equestrian, TRI (one yes covers all) and track in ops/awin-applications.md; add approved retailers to disclosure | CEO | after A4 | OPEN – BLOCKED on Dylan |
 | S-08 | GoatCounter site (A7) → set GOATCOUNTER in build.py; token into task prompts only | OPERATOR | after A7 | OPEN – BLOCKED on Dylan |
 | S-09 | Search Console + Bing verified (A8), sitemap submitted, IndexNow ping after every publish | SEO | Wed 9 Dec 2026 | OPEN |
 | S-10 | Pinterest live (A3 + Tailwind yes): 6+ keyword boards (Horse Riding Gifts UK, Pony Mad Kids Gifts, Horse Rugs Guide UK, Riding Clothes & Boots, Beginner & Returning Riders, Riding Hats & Safety), smart schedule, 1 pin/day per URL, "Ad" in descriptions | GROWTH | 3 days after A3 | OPEN – BLOCKED on Dylan |
@@ -25,3 +25,4 @@ and register rows EQ-45 to EQ-48 there.
 | S-15 | ops/seo/target-queries.md created from sites/equestrian/target-queries.md (Rented Nest repo) with covered/not-covered status | SEO | Wed 2 Dec 2026 | OPEN |
 | S-16 | January plan: switch home/links from gifts to New Year riding (returning riders, January sales, winter kit) on 27 Dec | OPERATOR | Sun 27 Dec 2026 | OPEN |
 | S-17 | First 8-week review: search impressions/clicks per guide, Pinterest outbound clicks, Awin/Amazon clicks – decide by end of March 2027 whether the site earns its place (seed-incubator next_test) | CEO | Mon 29 Mar 2027 | OPEN |
+| S-18 | Old Site #2 tasks (Saturday content bank, 4 Jan kickoff) switched off (A10) | CEO | Sun 29 Nov 2026 | DONE 29 Nov – disabled in chat |

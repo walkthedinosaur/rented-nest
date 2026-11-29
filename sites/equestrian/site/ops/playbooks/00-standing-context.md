@@ -66,8 +66,10 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   that could reasonably go either way. Everything else: decide, do, and report it weekly.
 - Batch approvals: one short list with a recommended answer each, in the Monday CEO report – never drip-feed.
 - Prepare everything first so Dylan's part is one click, one sign-in or one paste, with exact steps.
-- Standing posting permission for website, Pinterest and Instagram: **not yet given for Saddle & Sundry** (approval
-  list A9). Until then: the website may be published (it's ours), but schedule pins / post to Instagram only after A9.
+- **Standing posting permission (A9) – GIVEN by Dylan in chat, 29 Nov 2026 ("yes to all").** Agents may publish to
+  the website, Pinterest and Instagram for Saddle & Sundry at the best rate for growth, without per-post approval –
+  within the playbook rules and rates, and only from the Saddle & Sundry accounts (never Dylan's personal ones, never
+  The Rented Nest's or Ledgerly's).
 - Tell him plainly what's working and what isn't. Never invent numbers, prices, quotes, studies or sources.
 
 ## Rules that always apply
@@ -84,6 +86,15 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
 - One quality page a day at most. Write for the rider; no thin or duplicate pages.
 - Shared usage: this team shares Claude usage with The Rented Nest's agents (a Rented Nest run failed on 29 Nov with
   "usage limit reached"). Keep runs focused; if a run hits the limit, log it and let the daily operator catch up.
+
+## Approvals log
+- 29 Nov 2026 – Dylan: "yes to all" on A1–A10. Agents may now act on: A4 (apply to Naylors, LeMieux UK, GS Equestrian
+  and TRI Equestrian on Awin once Dylan has added saddleandsundry.co.uk as a promotional space – accepting each
+  programme's terms is covered by this yes), A9 (posting permission above), A10 (the two old Rented Nest-run Site #2
+  tasks were switched off the same evening). Still Dylan's hands-on steps: A1 buy the domain + DNS, A2 create the
+  empty repo, A3 Pinterest business account + Tailwind connect (Tailwind link given in chat; any Tailwind charge is
+  a spend – check the price shown and tell Dylan before he pays), A5 Amazon tracking ID, A7 GoatCounter site + token,
+  A8 DNS TXT records (agents supply), A6 Instagram after launch.
 
 ## Plan register
 After this file, read ops/playbooks/05-plan-register.md. Do every OPEN item your run owns that is due, tick it in the
