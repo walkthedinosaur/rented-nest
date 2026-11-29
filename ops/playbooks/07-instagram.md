@@ -94,3 +94,11 @@ Setup (done 29 Nov): Facebook Page "The Rented Nest" (id 61597237133331) created
 6. Check the preview, then press **Share** (Share now). Verify it on instagram.com ("Your story" ring), and check the Accounts Centre auto-share to Dylan White is still OFF.
 7. Log it in posts.json (`story_posted` date) and in ops/reports/ops-daily.md.
 Reels (next to prove): Business Suite → Create reel accepts video. Try the same relay plus click-patch with reel.mp4. If it works, use it for Reels and a full-size carousel, and drop the low-res screenshot route.
+
+## Cloud publishing via the Instagram Graph API (live 29 Nov 2026) – the PRIMARY route
+- `tools/ig_publish.py` publishes full-size carousels and Reels from the cloud; no Mac or browser is needed. The token (system user RentedNestPublisher, never expires) is held ONLY in the cloud scheduled task's prompt as IG_TOKEN. Never commit it, log it or put it in a report.
+- Schedule (cloud task "Instagram publisher"): Mon + Fri = next due carousel (`--next`); Wed = a Reel of the most recent carousel with a reel.mp4 (`<slug> --reel`; build it with tools/make_reel.py if missing). Max 1 feed post a day.
+- The API never cross-posts to Facebook, so Dylan's personal profile is safe by design.
+- The Mac task "Instagram Story links" runs 15 min later and only adds the Story with a link sticker through Business Suite (the API can't do stickers). If the Mac is off, only the Story is missed.
+- If the API returns an auth error, the token was revoked: tell Dylan in one line, and fall back to the browser method above if the Mac is on.
+- The browser carousel method above is now the fallback only.
