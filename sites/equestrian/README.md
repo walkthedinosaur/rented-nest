@@ -49,3 +49,10 @@ pre-launch runs only write drafts here.
 - New scheduled runs for site #2: Content Mon + Thu afternoon, SEO Sat. Created by the CEO agent in launch week
   (register #48) from sites/equestrian/playbooks/.
 - Register: shared ops/playbooks/05-plan-register.md – site #2 rows are prefixed "EQ".
+
+## 29 Nov 2026 – blueprint build (supersedes the 11 Jan launch plan)
+Dylan pasted the agent-run-business blueprint and chose: Saddle & Sundry, launch THIS WEEK (Christmas gifts),
+full agent team, £100/month ceiling. The complete site + ops brain is staged in `sites/equestrian/site/` until
+Dylan creates github.com/walkthedinosaur/saddle-and-sundry; then the Saddle & Sundry daily operator imports it
+(its register S-02). From now on Saddle & Sundry has its OWN agent team and register – the Rented Nest agents should
+not run site #2 work (EQ-46/47/48 are superseded; the Saturday content-bank run can stop).
