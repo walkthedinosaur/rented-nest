@@ -69,3 +69,4 @@ Dylan, in chat: "you have my permission to post to the website, Instagram and Pi
 - Website and Pinterest: publish and schedule without asking (as before), within the playbook rules and rates.
 - Instagram: agents may publish the prepared posts (ops/instagram/posts.json, Mon/Wed/Fri, max 1 feed post a day) from @therentednestonline without asking each time. Never post from Dylan's personal account (dylanwhite9058) – check the signed-in account first and stop if it isn't @therentednestonline. Never enter passwords.
 - Still Dylan's: spend, accepting terms, new accounts, passwords, comments/DMs to people, anything outside these three channels.
+- Never share anything to Dylan's personal Facebook profile ("Dylan White"). Auto-share from @therentednestonline was turned off in Accounts Centre on 29 Nov 2026; agents check it is still off before every Instagram post.

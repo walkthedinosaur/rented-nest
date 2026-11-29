@@ -75,6 +75,6 @@ Standing permission from Dylan – post posts.json entries Mon/Wed/Fri, max 1 fe
 2. Open Create → Post. Keep that tab; open a second tab for slides.
 3. For each slide in order: open the PNG URL, run JS to set html/body/img `cursor:none`, body `margin:0;overflow:hidden`, img `100vw x 100vh, object-fit:fill` (await img.decode()), hover at the top-right corner, take a full-scale screenshot (not scaled), then upload_image that screenshot ID into the Create dialog's file input (re-find the gallery input after the first add).
 4. Crop 4:5 → Next → Next. Paste caption.txt exactly.
-5. Under "Share to", switch off Dylan White / Facebook and pick **"Don't share this post"** (never "Stop sharing all posts" – that's an account setting).
+5. HARD RULE (Dylan, 29 Nov): never share to Dylan's personal Facebook. Auto-share was switched OFF in Accounts Centre on 29 Nov (posts and stories). Before Share, check "Share to → Dylan White / Facebook" is OFF; if it shows on, switch it off ("Don't share this post"). If unsure, don't post – tell Dylan.
 6. Share, wait for "Your post has been shared", confirm it tops the profile grid, then set `posted` + `url` in posts.json, commit and push.
 Known limit: screenshot route gives ~500px-wide slides. If quality complaints arise, move to the Meta Content Publishing API.
