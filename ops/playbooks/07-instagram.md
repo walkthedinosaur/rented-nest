@@ -68,3 +68,13 @@ latest growth review; nothing out of season. Updated every Friday run in step 5a
 - Comments: agents may DRAFT comments (1–2 sentences, helpful, on-topic, no links, no selling, no claims of personal
   experience the brand doesn't have) but post only after Dylan says yes to each one – posting is public. Max ~5 a day.
   30 Oct: posted 1 approved comment on @emmajanepalin's secondhand-shopping reel (p/DfAkb1FIICQ).
+
+## Agent posting method (proven 29 Nov 2026)
+Standing permission from Dylan – post posts.json entries Mon/Wed/Fri, max 1 feed post a day, from @therentednestonline only.
+1. Claude in Chrome. Check the profile shows therentednestonline (never dylanwhite9058). Never enter passwords – if logged out, stop and tell Dylan.
+2. Open Create → Post. Keep that tab; open a second tab for slides.
+3. For each slide in order: open the PNG URL, run JS to set html/body/img `cursor:none`, body `margin:0;overflow:hidden`, img `100vw x 100vh, object-fit:fill` (await img.decode()), hover at the top-right corner, take a full-scale screenshot (not scaled), then upload_image that screenshot ID into the Create dialog's file input (re-find the gallery input after the first add).
+4. Crop 4:5 → Next → Next. Paste caption.txt exactly.
+5. Under "Share to", switch off Dylan White / Facebook and pick **"Don't share this post"** (never "Stop sharing all posts" – that's an account setting).
+6. Share, wait for "Your post has been shared", confirm it tops the profile grid, then set `posted` + `url` in posts.json, commit and push.
+Known limit: screenshot route gives ~500px-wide slides. If quality complaints arise, move to the Meta Content Publishing API.
