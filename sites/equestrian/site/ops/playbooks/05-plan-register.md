@@ -26,3 +26,4 @@ and register rows EQ-45 to EQ-48 there.
 | S-16 | January plan: switch home/links from gifts to New Year riding (returning riders, January sales, winter kit) on 27 Dec | OPERATOR | Sun 27 Dec 2026 | OPEN |
 | S-17 | First 8-week review: search impressions/clicks per guide, Pinterest outbound clicks, Awin/Amazon clicks – decide by end of March 2027 whether the site earns its place (seed-incubator next_test) | CEO | Mon 29 Mar 2027 | OPEN |
 | S-18 | Old Site #2 tasks (Saturday content bank, 4 Jan kickoff) switched off (A10) | CEO | Sun 29 Nov 2026 | DONE 29 Nov – disabled in chat |
+| S-19 | Launch pin bank in tools/pins.json via make_pins.py: 9 gift-guide pins (days 1–3) + 12 pins for days 4–7, check_pin_variety.py passes; schedule only on the Saddle & Sundry Tailwind account once it exists | CONTENT | Fri 4 Dec 2026 | OPEN |

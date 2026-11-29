@@ -10,6 +10,9 @@ Reels move the needle faster than SEO (6–18 months).
   page, /links and the first pins. Add a "last order dates" note only from retailers' own pages, dated.
 - Pinterest (once live and approved): week 1 = 3 pins/day across 6 boards (new account – ramp gently), week 2 = 5/day,
   then the growth marketer sets the ramp. 1 pin/day per URL, 7-day same-URL rule, unique image per pin.
+- Pin bank first (added 29 Nov review): the week-1 pins are made in tools/pins.json before the account is connected
+  (register S-19), so pinning starts the same day. Week-1 order: days 1–3 the three gift guides only (1/day each),
+  days 4–7 add winter riding, first lesson, jodhpurs vs breeches, returning riders and the new safety-kit guides.
 - Content: 2 new guides per content run until 20 (register S-12); gift/stocking-filler and winter-riding first.
 
 ## Phase 2 – New Year riders (27 Dec – end Feb)
