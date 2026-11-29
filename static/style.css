@@ -398,3 +398,11 @@ article.guide .hero { margin: 0 0 28px; }
   .guide-body > .section-img { aspect-ratio: 21 / 9; }
   .guide-body h2 { font-size: 32px; }
 }
+
+/* Quick-buys list at the top of a guide (daily operator, 29 Nov) – reuses the /links picklist styles */
+.quick-buys { margin: 0 0 28px; }
+.quick-buys h2 { margin: 0 0 8px; }
+.quick-buys .shop a { display: inline-block; background: var(--pink); color: var(--navy); font-weight: 700; font-size: 14px; text-decoration: none; padding: 8px 12px; border-radius: 999px; line-height: 1.2; }
+.quick-buys .shop a:hover { box-shadow: 2px 2px 0 var(--navy); }
+.quick-buys .why { font-size: 14px; }
+.quick-buys .tip { margin-top: 12px; }
