@@ -36,6 +36,8 @@ consulted ONLY on things that cost money, and on actions the safety rules reserv
 - Instagram: @therentednestonline (from 30 Oct). Agents make 3 carousel posts a week (playbook 07, Fridays) into
   static/social/ → therentednest.co.uk/social/ (noindex); Dylan schedules them. Bio link page: /links.
 
+- Affiliate dashboards (from 30 Nov 2026): Claude in Chrome on Dylan's Mac is signed in to Amazon Associates and Awin (read-only use: reports only – never change settings, join programmes or accept terms). URLs + latest numbers: ops/reports/affiliate-check-*.md. Only reachable when the Mac is on; otherwise use the forwarded emails.
+
 ## Current plan
 Read ops/plan/growth-plan-2026q4.md every run – it sets pin volume, board growth, SEO cluster pace and launches.
 

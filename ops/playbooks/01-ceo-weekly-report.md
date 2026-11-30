@@ -19,7 +19,7 @@ Second line: outbound clicks to retailers (Amazon + Awin), the leading indicator
    Last 7 days: visits, top pages, referrers (Pinterest/Google).
 4. Awin (built-in browser, ui.awin.com/awin/affiliate/3120264): programme statuses (Joined/Pending/Rejected) and
    any clicks/commission; update ops/awin-applications.xlsx Status + Date decided.
-5. Amazon: from forwarded Associates emails only (no login) – qualifying sales so far, days left to the deadline,
+5. Amazon + Awin: read the dashboards via Claude in Chrome if reachable (URLs in the latest ops/reports/affiliate-check-*.md; reports only), else forwarded emails – qualifying sales so far, days left to the deadline,
    any warnings.
 6. Email sweep per ops/email-monitoring.md (read-only).
 
