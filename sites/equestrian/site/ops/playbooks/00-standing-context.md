@@ -23,6 +23,8 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   Once the new repo exists, the first run that sees it copies `sites/equestrian/site/` into it (keep history simple:
   one "Import from staging" commit), turns on GitHub Pages (Settings → Pages → main /docs) if the API allows, and
   replaces the staging folder with a README pointing to the new repo (register S-02).
+  **Scheduled runs cannot add a repository themselves** (found 30 Nov). Until Dylan has given the tasks access to
+  saddle-and-sundry (approval A11 / register S-20), a refused clone means "keep working in staging" – don't retry.
 - Commit as "Saddle & Sundry agents" <walkthedinosaur@users.noreply.github.com>.
 - `python3 build.py` builds content/ → docs/ (GitHub Pages serves docs/; CNAME saddleandsundry.co.uk). Brand settings
   (Instagram, Pinterest, GoatCounter code, Pinterest verify code, Amazon tag) are in the config block at the top of

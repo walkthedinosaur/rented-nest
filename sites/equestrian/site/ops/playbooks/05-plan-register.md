@@ -9,7 +9,7 @@ and register rows EQ-45 to EQ-48 there.
 | # | Item | Owner | Due | Status |
 |---|---|---|---|---|
 | S-01 | Approval list A1–A9 sent to Dylan (domain, repo, Pinterest, Awin, Amazon ID, Instagram, GoatCounter, Search Console, posting permission) | CEO | Sun 29 Nov 2026 | DONE 29 Nov – sent in chat at set-up |
-| S-02 | New repo exists → import sites/equestrian/site/ from the Rented Nest repo, enable Pages (main /docs), leave a pointer README in staging | OPERATOR | first run after Dylan's A2 | OPEN |
+| S-02 | New repo exists → import sites/equestrian/site/ from the Rented Nest repo, enable Pages (main /docs), leave a pointer README in staging | OPERATOR | first run after Dylan's A2 + A11 (S-20) | OPEN – BLOCKED on Dylan (repo not reachable from scheduled runs, 30 Nov) |
 | S-03 | Domain bought (A1) → DNS for GitHub Pages (4 A records + www CNAME – give Dylan exact records if he must enter them), HTTPS on, site returns 200 | OPERATOR (with Dylan) | Thu 3 Dec 2026 | OPEN |
 | S-04 | Photos for all 12 launch guides + home collage: licence-checked download per 00, CREDITS.md updated, no broken images | OPERATOR | Wed 2 Dec 2026 | OPEN |
 | S-05 | Pre-publish check of every launch guide: links open (fix GS /de/ and ?page= URLs), prices dated, safety claims dated, "Ad" present, no invented facts | CONTENT | Wed 2 Dec 2026 | OPEN |
@@ -26,4 +26,5 @@ and register rows EQ-45 to EQ-48 there.
 | S-16 | January plan: switch home/links from gifts to New Year riding (returning riders, January sales, winter kit) on 27 Dec | OPERATOR | Sun 27 Dec 2026 | OPEN |
 | S-17 | First 8-week review: search impressions/clicks per guide, Pinterest outbound clicks, Awin/Amazon clicks – decide by end of March 2027 whether the site earns its place (seed-incubator next_test) | CEO | Mon 29 Mar 2027 | OPEN |
 | S-18 | Old Site #2 tasks (Saturday content bank, 4 Jan kickoff) switched off (A10) | CEO | Sun 29 Nov 2026 | DONE 29 Nov – disabled in chat |
+| S-20 | Scheduled tasks given access to walkthedinosaur/saddle-and-sundry (A11): scheduled runs cannot add repos themselves (30 Nov: "a run cannot add repositories"), so Dylan asks Claude in a claude.ai chat to add the repo to the six "Saddle & Sundry – …" tasks (replace them if needed). S-02 depends on this | DYLAN | Wed 2 Dec 2026 (with A2) | OPEN |
 | S-19 | Launch pin bank in tools/pins.json via make_pins.py: 9 gift-guide pins (days 1–3) + 12 pins for days 4–7, check_pin_variety.py passes; schedule only on the Saddle & Sundry Tailwind account once it exists | CONTENT | Fri 4 Dec 2026 | OPEN |
