@@ -9,7 +9,7 @@ and register rows EQ-45 to EQ-48 there.
 | # | Item | Owner | Due | Status |
 |---|---|---|---|---|
 | S-01 | Approval list A1–A9 sent to Dylan (domain, repo, Pinterest, Awin, Amazon ID, Instagram, GoatCounter, Search Console, posting permission) | CEO | Sun 29 Nov 2026 | DONE 29 Nov – sent in chat at set-up |
-| S-02 | New repo exists → import sites/equestrian/site/ from the Rented Nest repo, enable Pages (main /docs), leave a pointer README in staging | OPERATOR | first run after Dylan's A2 + A11 (S-20) | OPEN – BLOCKED on Dylan (repo not reachable from scheduled runs, 30 Nov) |
+| S-02 | New repo exists → import sites/equestrian/site/ from the Rented Nest repo, enable Pages (main /docs), leave a pointer README in staging | OPERATOR | first run after Dylan's A2 + A11 (S-20) | OPEN – repo CREATED 30 Nov (empty, private) at Dylan's request; still BLOCKED on Dylan: make it public (Pages needs it on a free plan) + A11/S-20 repo access for the tasks |
 | S-03 | Domain bought (A1) → DNS for GitHub Pages (4 A records + www CNAME – give Dylan exact records if he must enter them), HTTPS on, site returns 200 | OPERATOR (with Dylan) | Thu 3 Dec 2026 | OPEN |
 | S-04 | Photos for all 12 launch guides + home collage: licence-checked download per 00, CREDITS.md updated, no broken images | OPERATOR | Wed 2 Dec 2026 | DONE 30 Nov – 17 licence-checked Unsplash photos downloaded + logged in static/photos/CREDITS.md; 39 unconfirmable draft photos swapped for licensed ones; heroes fixed to <id>.jpg; 13 pages render with 0 broken images. Follow-up S-21 for photo variety |
 | S-05 | Pre-publish check of every launch guide: links open (fix GS /de/ and ?page= URLs), prices dated, safety claims dated, "Ad" present, no invented facts | CONTENT | Wed 2 Dec 2026 | OPEN |
