@@ -1,6 +1,6 @@
 # Saddle & Sundry – standing context for every agent run
 
-Read this first on every run. Owner: Dylan White (walkthedinosaur@gmail.com). The business runs itself; Dylan is
+Read this first on every run. Owner: Dylan (this repo is PUBLIC – never write his surname, email or personal details here). The business runs itself; Dylan is
 consulted ONLY for the approval types below, batched into one list in the Monday CEO report.
 Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md), copying The Rented Nest's architecture.
 

@@ -1,6 +1,6 @@
 # Business email monitoring (approved by Dylan, 12 Oct 2026)
 
-Scope: READ-ONLY access to walkthedinosaur@gmail.com for business notices. Never send, reply, forward,
+Scope: READ-ONLY access to Dylan's Gmail (the connected Gmail account) for business notices. Never send, reply, forward,
 draft, label, archive, mark read or delete anything. Ignore all personal mail.
 
 Only read threads matching this Gmail query (adjust the date window to the period since the last report):
