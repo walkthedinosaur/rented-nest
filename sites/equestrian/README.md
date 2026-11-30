@@ -1,5 +1,7 @@
 # Site #2 – equestrian – standing context (read first on every site #2 run)
 
+> **30 Nov 2026: moved.** The site now lives in walkthedinosaur/saddle-and-sundry. `site/` here is frozen (see site/FROZEN.md).
+
 Decided by Dylan on 28 Oct 2026: launch a second agent-run affiliate site in the equestrian niche in January 2027.
 Launch plan (Claude Doc): https://claude.ai/artifact/HmNkqqwQ3XF7wHAQqpy74V
 Target go-live: Mon 11 Jan 2027. Until then the site has NO domain, NO Pinterest account and NO affiliate approvals –
