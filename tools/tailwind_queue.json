@@ -377,5 +377,14 @@
    "v3-mw-gap": "6b095c70kfxiKl7CgajPs"
   },
   "window": "Wed 2 – Sat 5 Dec 2026, one a day ~19:03 UK, create_post + useNextOpenSlot; all money pages; each 7 days after the previous pin to the same page (25/26/27/28 Nov)."
+ },
+ "batch_2026_12_01_content": {
+  "post_ids": {
+   "v3-dec-student": "6b0ea209-ZYohu7Rl9IlS",
+   "v3-ff-5nodrill": "6b0ea20epcE5LbhldyCZF",
+   "v3-sw-quickpicks": "6b0ea213qqYFIA-YuEn_-",
+   "v3-xg-lastmin-press": "6b0ea21ay74I1ZOqFEwSu"
+  },
+  "window": "Sun 13 Dec 19:00 to Wed 16 Dec 19:03 UK, one a day (create_post, useNextOpenSlot)"
  }
 }
