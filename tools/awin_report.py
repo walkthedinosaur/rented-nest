@@ -36,7 +36,7 @@ class AuthError(Exception):
 
 
 def get(path, **params):
-    tok = os.environ.get("AWIN_TOKEN", "").strip()
+    tok = os.environ.get("AWIN_TOKEN", "").strip().strip("<>\"'").strip()  # tolerate a pasted <token> or quotes
     if not tok:
         raise AuthError("AWIN_TOKEN not set")
     url = f"{API}{path}?" + urllib.parse.urlencode(params)
