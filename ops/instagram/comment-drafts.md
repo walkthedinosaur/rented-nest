@@ -24,4 +24,4 @@ Skipped: @emmajanepalin (only new post is the 27 Nov second-shop announcement â€
 @londonrentersunion (nothing new in the window; campaign content), @charlottejacklin Interflora AD (sponsored) and
 Black Friday favourites post (sales), @ourcuratedabode shop-makeover reels (shop renovation diary, not home; already
 commented on their shop news 13 Nov), @apartmenttherapy Williamsburg tour (one per account â€“ Astana tour fits renters better),
-@habitatuk / @ikeauk (nothing new in the window checked).
+@habitatuk (newest post 27 Nov, outside the window); @ikeauk not checked this run.
