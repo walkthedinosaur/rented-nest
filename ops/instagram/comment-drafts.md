@@ -1,6 +1,6 @@
 # Instagram comment drafts – 2026-12-01 (Tue)
 
-Drafted by the Social agent. Awaiting Dylan's approval – nothing posted yet.
+Drafted by the Social agent. Dylan approved all 4 ("Approved all"); all 4 POSTED 1 Dec via the built-in browser and logged in comments-log.md.
 Window: posts from 28 Nov–1 Dec. Two usable posts from the five core accounts, so 2 more came from other followed accounts.
 
 1. **@stephkaluza** · https://www.instagram.com/stephkaluza/p/DgXqZRqDogd/
