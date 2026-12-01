@@ -1,26 +1,27 @@
-# Instagram comment drafts – 2026-11-20 (Fri)
+# Instagram comment drafts – 2026-12-01 (Tue)
 
-Drafted by the Social agent. Dylan approved all 4 ("Approved"); all 4 POSTED 20 Nov via the built-in browser and logged in comments-log.md.
-Window: posts from 17–20 Nov. Only 1 usable post from the five core accounts, so 3 more came from other followed accounts.
+Drafted by the Social agent. Awaiting Dylan's approval – nothing posted yet.
+Window: posts from 28 Nov–1 Dec. Two usable posts from the five core accounts, so 2 more came from other followed accounts.
 
-1. **@charlottejacklin** · https://www.instagram.com/charlottejacklin/reel/Df5GO6TNfsi/
-   Post: "Christmas Planning Diaries, episode three" – easy chocolate button bites with pretzels, pistachios and cranberries, suggested as party food or homemade gifts (18 Nov).
-   Draft: "These look far too easy for how impressive they are – popped into little bags, they'd make such a sweet homemade gift for neighbours 🍫"
+1. **@stephkaluza** · https://www.instagram.com/stephkaluza/p/DgXqZRqDogd/
+   Post: "'Tis the season of making whimsical biscuits" – iced star, snowflake and bunny Christmas biscuits (30 Nov).
+   Draft: "Stars, snowflakes and bunnies – these are almost too pretty to eat! A plate of homemade biscuits is such an easy way to make any home feel festive ⭐️"
 
-2. **@apartmenttherapy** · https://www.instagram.com/apartmenttherapy/p/Df47lV-E9LD/
-   Post: $542 kitchen makeover by @the_home_boys – kept the original cabinets, covered the old backsplash, disguised the washing machine (18 Nov).
-   Draft: "Working with what's already there is such a smart approach – covering the backsplash and hiding the washing machine are ideas renters can borrow too, as long as they're removable."
+2. **@charlottejacklin** · https://www.instagram.com/charlottejacklin/p/DgZf1JNjaLn/
+   Post: "Happy December 1st" – camera-roll favourites from past Christmases; doing things simply because they bring joy, even the "wonderfully unnecessary" Christmas butter dish (1 Dec).
+   Draft: "Here's to the wonderfully unnecessary! Little things like a Christmas butter dish are exactly what make a home – rented or not – feel like yours in December ✨"
 
-3. **@dunelmuk** · https://www.instagram.com/dunelmuk/reel/Df7fLoxs5YV/
-   Post: "Green Room" episode two – their furniture designer on where Christmas guests should sleep: sofa beds, "anything but the blow-up bed" (19 Nov).
-   Draft: "A sofa bed is such a good answer for small flats – a proper bed for guests at Christmas and your sofa back the rest of the year. Anything but the blow-up bed is the right verdict 🎄"
+3. **@apartmenttherapy** · https://www.instagram.com/apartmenttherapy/p/DgXxrvZkqXH/
+   Post: Home tour in Astana, Kazakhstan – designer Diana Karimova made it "always feel warm and cozy" for cold winters, built around the owners' colourful art, an Uzbek-fabric chair and a Moroccan tray table (30 Nov).
+   Draft: "Building a home around pieces the owners already love is such a lovely way to make it feel warm – and art, textiles and a tray table are cosy touches renters can take with them when they move."
 
-4. **@habitatuk** · https://www.instagram.com/habitatuk/p/Df4CU97EUUp/
-   Post: The team's current top home tips – a statement chair as an extra seat, an easy chocolate mousse, anemones to lift a space as nights darken, balancing chunky and curved shapes (18 Nov).
-   Draft: "Fresh flowers as the nights draw in is such a lovely tip – one of the easiest ways to lift a rented room without changing a thing 🌸"
+4. **@dunelmuk** · https://www.instagram.com/dunelmuk/reel/DgU5C5ERWKK/
+   Post: Quick DIY Christmas gift – a wavy wooden photo frame with striped pillowcase fabric as the backdrop for photo-booth strips (29 Nov).
+   Draft: "Such a clever gift idea – the striped fabric makes photo-booth strips look like a proper keepsake, and a frame that stands on a shelf needs no nails in a rented wall 🎄"
 
-Skipped: @stephkaluza (newest is the glass-stirrer workshop post again – craft event, not home; star garland already commented),
-@emmajanepalin (newest is still the post about losing George – personal/sad), @georgiewebart (nothing new since the
-16 Nov reel we commented on), @londonrentersunion (all three recent posts are the 21 Nov demo call-out – political),
-@charlottejacklin Skylight AD (sponsored), @apartmenttherapy Black Friday deals roundup (sales post),
-@ourcuratedabode (nothing in the window), @ikeauk (wrapping-paper offer and IKEA x Xbox gaming launch – promo, off-topic).
+Skipped: @emmajanepalin (only new post is the 27 Nov second-shop announcement – business news, outside the window),
+@georgiewebart (studio sale post – selling; Mon Pote maker's market collab – event already passed),
+@londonrentersunion (nothing new in the window; campaign content), @charlottejacklin Interflora AD (sponsored) and
+Black Friday favourites post (sales), @ourcuratedabode shop-makeover reels (shop renovation diary, not home; already
+commented on their shop news 13 Nov), @apartmenttherapy Williamsburg tour (one per account – Astana tour fits renters better),
+@habitatuk / @ikeauk (nothing new in the window checked).
