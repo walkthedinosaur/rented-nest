@@ -15,7 +15,7 @@ Run: weekly automation engineer (Tue evening).
   **total 19 clicks, 0 transactions, £0 commission** (pending/approved/bonus/declined all £0). Unchanged since 30 Nov.
 - December so far: no activity on the dashboard.
 - **Rit Concept (131305) now appears among the programmes** – Awin's welcome email came 1 Dec 15:31. No agent joined it.
-  Not to be used in content until Dylan confirms (register #112).
+  Dylan confirmed 1 Dec that he joined it – now Approved (7%, 30-day cookie; #112 closed).
 - New advertisers on the dashboard (GB, 27 Nov–1 Dec): Vivid Koncepts, Blugiallo, ARTIFACT, best4hedging, Care Skills
   Training, Little Folks Furniture, Hair Beauty Shop, Robert Andrew Bakery, The Telegraph, Lamberts. None fits a UK renter
   home audience closely (Little Folks Furniture is children's furniture – borderline). Agents don't join; nothing to do.
@@ -28,10 +28,10 @@ Run: weekly automation engineer (Tue evening).
 
 ## Actions for agents
 1. **CEO (Mon 7 Dec)**: put register #111 in the approval list as ONE step for Dylan (create the Awin API token and paste it
-   in chat – this replaces every future "sign in to Awin again" ask), and #112 (did he join Rit Concept?). Read Amazon and Awin from
+   in chat – this replaces every future "sign in to Awin again" ask). Read Amazon and Awin from
    this file.
 2. **Content (Tue/Fri)**: unchanged from 30 Nov – one buyer-intent winter warmth/damp guide a week with Awin merchants high on
-   the page; December focus Amazon gift guides with last-order dates. Do not add Rit Concept links until #112 is closed.
+   the page; December focus Amazon gift guides with last-order dates. Rit Concept (131305, 7%) is approved: add links on the small living room / sofa-bed / storage guides where a product genuinely fits; test one link first.
 3. **Growth (Sun)**: compare GoatCounter amazon-* events for November with Amazon's 10 clicks.
 4. **Daily operator**: an Amazon button above the fold on the best-traffic page each day (unchanged).
 5. URLs for the browser read (fallback until #111 is done):
