@@ -86,3 +86,7 @@ Status: [ ] not started · [b] brief written · [x] published. Volumes not verif
 - [b] landlord says i owe rent arrears but i have paid (brief rent-arrears-but-paid-england.md) – community 22 Nov Q1; SERP CA "paying off arrears" + Which? landlord-side
 - Skipped 25 Nov: "can i withhold rent for repairs" (Shelter ×4 + Citizens Advice own it), "landlord responsibility extractor fan" as a new page
   (already a full h2 + 2 FAQs on the condensation guide; SC query "landlord responsibility ventilation" pos 83 is a ranking problem there – don't split it)
+
+## SEO run 2 Dec (cloud; Search Console not read)
+- [b] can my landlord stop me having guests uk (brief guests-staying-over-rented-flat-england.md) – SERP MSE forum ×2, Legislate, Landlord Law Blog (Jan 2023, pre-RRA), a Canadian site, co-living/agent blogs; no Shelter/CA answer page. Seasonal (Christmas guests).
+- Skipped 2 Dec: "landlord refusing to fix boiler in winter" (no-heating-hot-water-landlord-england already covers it; Shelter, CA and councils own the SERP).
