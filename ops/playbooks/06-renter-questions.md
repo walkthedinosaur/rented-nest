@@ -33,6 +33,10 @@ Goal: grow the renter-question SEO cluster to 30–50 pages by mid-January 2027.
    can't be fetched, don't publish. Write the pages as drafts in ops/seo/drafts/<slug>.html, mark every fact not
    already sourced in an existing guide [VERIFY], set the brief to DRAFTED, add/update a register row to publish them,
    and message Dylan once that the run couldn't publish. Never fill facts from memory to get a page out.
+   Fetch tip (3 Dec 2026): in the unattended cloud run, WebFetch WORKED for URLs that a WebSearch had just returned
+   (GOV.UK, Shelter, Citizens Advice, Housing Ombudsman, unsplash.com/s/photos/...), but a URL typed from memory hit the
+   unanswered permission prompt. So: WebSearch first, then WebFetch only the exact URLs in the results (also for
+   Unsplash: search "unsplash <topic>" and fetch the returned /s/photos/ page). Only use 8a if that fails too.
 9. Cross-link from 1–2 related guides. Mark the query [x] in target-queries.md. Tick any register item done.
 
 ## D. Publish
