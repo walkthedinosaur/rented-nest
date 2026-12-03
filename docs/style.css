@@ -226,6 +226,7 @@ section.hero { overflow-x: clip; }
 .season-links a:hover { transform: translateY(-1px); box-shadow: 3px 3px 0 #fff; }
 
 /* Direct shop buttons (#89, board 19 Nov): home seasonal cards + /links picks */
+.season-post { font-size: 15px; margin: -4px 0 10px; color: #fff; line-height: 1.4; } .season-post strong { color: var(--sun); } .season-post a { color: #fff; }
 .season-ad { font-size: 13px; margin: -4px 0 12px; color: #d9d6ee; }
 .season-ad strong { color: var(--sun); } .season-ad a { color: #fff; }
 .season-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 0 0 14px; }
