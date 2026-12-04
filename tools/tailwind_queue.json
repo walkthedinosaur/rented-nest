@@ -393,5 +393,22 @@
    "v3-arrears-paid": "6b11440f27CsfP_XUQvbQ"
   },
   "note": "Thu QUESTIONS drafts (no Ad – pages are ads: none), Renting Tips UK board; Tue/Fri content runs schedule them under the 7-day rule"
+ },
+ "daily_2026_12_02_operator": {
+  "post_ids": {
+   "v3-sf-lastmin-wrap": "6b0fd4384km0qOhMJxADy"
+  },
+  "window": "Thu 17 Dec 19:04 UK (recorded 4 Dec by the content run – the 2 Dec operator didn't log it here)"
+ },
+ "batch_2026_12_04_content": {
+  "post_ids": {
+   "v3-u20-alwayscold": "6b12ca2dgQqHy9zv9SmiA",
+   "v3-dp-6picks": "6b12ca36Jy0jUB8wMUpZT",
+   "v3-u10-office-mugs": "6b12ca385PcPyVsIVmttt",
+   "v3-dh-1bed": "6b12ca43FloyXVGzi2NAj",
+   "v3-ha-small-flat": "6b12ca44caKoVk06V7L9p",
+   "v3-cond-morning": "6b12ca46PkJoAV7eisFwJ"
+  },
+  "window": "Fri 18 Dec 19:05 to Wed 23 Dec 19:03 UK, one a day (create_post, useNextOpenSlot). Thu 17 was already filled by the 2 Dec operator pin."
  }
 }
