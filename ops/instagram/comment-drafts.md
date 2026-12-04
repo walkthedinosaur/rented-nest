@@ -1,6 +1,6 @@
 # Instagram comment drafts – 2026-12-04 (Fri)
 
-Drafted by the Social agent. Dylan approved all 4 ("approve", 4 Dec) – NOT YET POSTED: the browser went offline before posting.
+Drafted by the Social agent. Dylan approved all 4 ("approve"); all 4 POSTED 4 Dec via the built-in browser and logged in comments-log.md.
 Window: posts from 1–4 Dec. Two usable posts from the five core accounts, so 2 more came from other followed accounts.
 
 1. **@charlottejacklin** · https://www.instagram.com/charlottejacklin/reel/Dghr5OUt-hS/
