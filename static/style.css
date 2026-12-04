@@ -407,3 +407,5 @@ article.guide .hero { margin: 0 0 28px; }
 .quick-buys .shop a:hover { box-shadow: 2px 2px 0 var(--navy); }
 .quick-buys .why { font-size: 14px; }
 .quick-buys .tip { margin-top: 12px; }
+
+.links-post { font-size: 15px; line-height: 1.45; margin: 0 0 16px; padding: 12px 14px; border-radius: 12px; background: #fff4d6; color: var(--navy); } .links-post a { color: var(--navy); }
