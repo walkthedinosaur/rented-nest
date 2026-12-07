@@ -64,6 +64,7 @@ Read ops/plan/growth-plan-2026q4.md every run – it sets pin volume, board grow
 - Shortcode: `{{awin:<advertiser id>|<destination url>|<button label>}}` → tracked awin1.com deep link (publisher 3120264). Place next to the Amazon shortcode inside `<p class="shop">`.
 - Only use advertisers marked Approved in ops/awin-applications.xlsx. Add each newly approved retailer to content/disclosure.html.
 - Approved so far: Beldray (116389, 5% – tag @Beldrayuk on social), Homebase (115142, 2%, 30-day cookie), Dimplex (130445), La Redoute (1496 – category URLs like laredoute.co.uk/pplp/100/75363/75509/cat-75514.aspx; its /lndng/ctlg.aspx?artcl= search pages mostly 404), Pro Breeze (19716, approved 2 Nov – probreeze.com/products/… and /collections/… URLs), Rit Concept (131305, joined by Dylan 1 Dec, 7%, 30-day cookie – sofas, sofa beds, dining, storage, décor; ritconcept.com; slow-payment risk, see tracker).
+  Joined by Dylan 7 Dec 2026 (from invitations): Oh Sheet! (132239, 10%, 30-day cookie – bamboo toilet roll; first-flat essentials/storage only where it genuinely fits), Simbye (107814, travel eSIM, 20% – no natural fit, don't force links), Lush Lobster UK (130141 – range not yet read; check the programme profile before any use).
 - Rejected (don't reapply before ~20 guides + real traffic): Silentnight, Currys, Very, Robert Dyas, Not On The High Street.
 - Test one new link per retailer (it should land on the retailer page) before publishing.
 
