@@ -39,6 +39,15 @@ consulted ONLY on things that cost money, and on actions the safety rules reserv
 - Affiliate dashboards (from 30 Nov 2026): Claude in Chrome on Dylan's Mac is signed in to Amazon Associates and Awin (read-only use: reports only – never change settings, join programmes or accept terms). URLs + latest numbers: ops/reports/affiliate-check-*.md. Only reachable when the Mac is on; otherwise use the forwarded emails.
   Awin from the cloud (1 Dec 2026): `AWIN_TOKEN=… python3 tools/awin_report.py` prints last month, this month, YTD by merchant and joined/pending programmes via the read-only Awin API (no browser). The token goes ONLY in scheduled-task prompts, never the repo. Until a run has the token, or if it exits "AUTH:", use the browser read. Backlog of automation work: ops/plan/automation-backlog.md.
 
+## Website look (Dylan, 7 Dec 2026)
+- Dylan found the bright neon look (pink/lime/electric blue/violet, tilted cards, hard offset shadows) garish and asked for a
+  "more professional, cosy" look in pastels – "we are providing information". static/style.css now uses the calm pastel
+  layer (blush #efd3cc, butter #f2e2b8, powder blue #cfdde8, sage #d6e2cc, lavender #ded6ea; dark ink text; deep sage
+  #4f5f45 buttons with white text; soft shadows, no rotations). build.py POP = the same pastels.
+- Never reintroduce neon/saturated colours, offset "sticker" shadows or tilted elements on the website. New CSS uses the
+  existing variables (--pink/--sun/--blue/--lime/--violet are now the pastels, --btn for buttons). Pins and Instagram
+  designs are separate and unchanged unless Dylan asks.
+
 ## Current plan
 Read ops/plan/growth-plan-2026q4.md every run – it sets pin volume, board growth, SEO cluster pace and launches.
 

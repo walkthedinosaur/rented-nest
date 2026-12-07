@@ -280,12 +280,12 @@ def render_links(p, guides):
 </div></article>"""
 
 
-POP = [("#ff5c8a", "#1d1b3a"), ("#ffb627", "#1d1b3a"), ("#3d6bff", "#ffffff"), ("#c6f432", "#1d1b3a"),
-       ("#8b5cf6", "#ffffff"), ("#ff7a3d", "#1d1b3a"), ("#14b8a6", "#ffffff")]
+POP = [("#efd3cc", "#2e3a3c"), ("#f2e2b8", "#2e3a3c"), ("#cfdde8", "#2e3a3c"), ("#d6e2cc", "#2e3a3c"),
+       ("#ded6ea", "#2e3a3c"), ("#f3dcc9", "#2e3a3c"), ("#cfe4e0", "#2e3a3c")]  # calm pastels (7 Dec 2026)
 
 
 def label_colour(label, order):
-    """Stable bright colour per topic label (same as the Instagram 'pop' palette)."""
+    """Stable pastel colour per topic label."""
     return POP[order.index(label) % len(POP)] if label in order else POP[0]
 
 
