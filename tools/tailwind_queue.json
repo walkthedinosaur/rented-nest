@@ -410,5 +410,14 @@
    "v3-cond-morning": "6b12ca46PkJoAV7eisFwJ"
   },
   "window": "Fri 18 Dec 19:05 to Wed 23 Dec 19:03 UK, one a day (create_post, useNextOpenSlot). Thu 17 was already filled by the 2 Dec operator pin."
+ },
+ "batch_2026_12_08_content": {
+  "post_ids": {
+   "v3-noheat-keepwarm": "6b17dd67squEwDqTNg2Jt",
+   "v3-sell-4months": "6b11440e15swX-Wh5qd4v",
+   "v3-jan-whattobuy (carousel: cover + v3-jan-slide-airer, -duvet, -throw)": "6b17dd71Hal4GGzyw6mIO",
+   "v3-arrears-paid": "6b11440f27CsfP_XUQvbQ"
+  },
+  "window": "Thu 24 Dec 19:04 to Sun 27 Dec 19:00 UK, one a day (create_post / schedule_post, useNextOpenSlot). Sat 26 is the first carousel test pin (#116); slides defined in tools/carousel-jan-sales.json."
  }
 }
