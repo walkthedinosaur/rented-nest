@@ -1,0 +1,35 @@
+[
+ {
+  "slug": "v3-jan-slide-airer",
+  "layout": "split",
+  "palette": "teal",
+  "font": "bricolage",
+  "label": "January sales · 1 of 3",
+  "headline": "A heated clothes airer",
+  "sub": "The renter's tumble dryer – no plumbing, folds flat behind a door",
+  "photo": "1782032104503-b9ce90f753a1.jpg",
+  "guide": "/guides/january-sales-renters-uk.html#a-heated-clothes-airer"
+ },
+ {
+  "slug": "v3-jan-slide-duvet",
+  "layout": "arch",
+  "palette": "blush",
+  "font": "dmserif",
+  "label": "January sales · 2 of 3",
+  "headline": "A warmer duvet",
+  "sub": "A higher tog makes a cold bedroom bearable – check it fits your bed",
+  "photo": "1506720186575-11354d325017.jpg",
+  "guide": "/guides/january-sales-renters-uk.html#a-warmer-duvet-or-new-bedding"
+ },
+ {
+  "slug": "v3-jan-slide-throw",
+  "layout": "frame",
+  "palette": "lilac",
+  "font": "fraunces",
+  "label": "January sales · 3 of 3",
+  "headline": "A washable heated throw",
+  "sub": "Warm yourself, not the whole flat – look for a detachable controller",
+  "photo": "1640794334953-47993ef59351.jpg",
+  "guide": "/guides/january-sales-renters-uk.html#a-washable-heated-throw"
+ }
+]

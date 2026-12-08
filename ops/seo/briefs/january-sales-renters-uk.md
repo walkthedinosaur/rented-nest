@@ -1,5 +1,5 @@
 # Brief: January sales for renters (UK) – what's worth buying for a rented flat
-Written: 2026-11-11 (SEO run, supports register #15) · For: CONTENT run Tue 22 Dec (register #15) · Status: UNWRITTEN
+Written: 2026-11-11 (SEO run, supports register #15) · For: CONTENT run Tue 22 Dec (register #15) · Status: PUBLISHED 8 Dec 2026 (content run) – live deals block to be filled from 26 Dec
 Suggested slug: /guides/january-sales-renters-uk.html · Suggested label: Deals
 
 ## Target query
