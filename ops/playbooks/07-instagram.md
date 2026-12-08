@@ -93,6 +93,7 @@ Setup (done 29 Nov): Facebook Page "The Rented Nest" (id 61597237133331) created
 5. Click **Edit** → **More stickers** → **Link**. Paste the guide URL with `?utm_source=instagram&utm_medium=story&utm_campaign=<slug>` and sticker text such as "See all the gifts" (25 chars max). Apply, then Apply. The sticker lands in the centre band under "Tap the link ↓" and can't be dragged, which is why the template leaves that band clear.
 6. Check the preview, then press **Share** (Share now). Verify it on instagram.com ("Your story" ring), and check the Accounts Centre auto-share to Dylan's personal Facebook is still OFF.
 7. Log it in posts.json (`story_posted` date) and in ops/reports/ops-daily.md.
+Seen 8 Dec 2026: the Link sticker now lands around 40% down the story (over the photo, above "Tap the link below ↓"), not in the reserved band, so the dashed "place link sticker here" placeholder stays visible and the arrow points away from it. Next content run: change the --story template in tools/make_ig.py so the clear band sits where the sticker lands (or drop the placeholder and arrow), then re-render pending story.png files.
 Reels (next to prove): Business Suite → Create reel accepts video. Try the same relay plus click-patch with reel.mp4. If it works, use it for Reels and a full-size carousel, and drop the low-res screenshot route.
 
 ## Cloud publishing via the Instagram Graph API (live 29 Nov 2026) – the PRIMARY route
