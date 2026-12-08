@@ -1,26 +1,22 @@
-# Instagram comment drafts – 2026-12-04 (Fri)
+# Instagram comment drafts – 2026-12-08 (Tue)
 
-Drafted by the Social agent. Dylan approved all 4 ("approve"); all 4 POSTED 4 Dec via the built-in browser and logged in comments-log.md.
-Window: posts from 1–4 Dec. Two usable posts from the five core accounts, so 2 more came from other followed accounts.
+Drafted by the Social agent. Awaiting Dylan's approval – nothing posted yet.
+Window: posts from 5–8 Dec. Only one usable post from the five core accounts, so 2 more came from other followed accounts.
 
-1. **@charlottejacklin** · https://www.instagram.com/charlottejacklin/reel/Dghr5OUt-hS/
-   Post: Her third annual Christmas craft night – ten friends squeezed into her house with candles, pink fizz and wonky origami paper stars, 6pm–10pm (4 Dec).
-   Draft: "Candles, fizz and wonky paper stars sounds like the perfect night – and proof you don't need a big house to host, just a cosy one and good friends ⭐"
+1. **@emmajanepalin** · https://www.instagram.com/emmajanepalin/p/Dgnog-vCB0M/
+   Post: Got the keys to their second shop (OCA 2, @ourcuratedabode) and opened it after 7 days of hard graft – "the pretty to our practical", vintage homeware and hosting pieces (7 Dec).
+   Draft: "Seven days from keys to open doors is incredible – and 'the pretty to our practical' is the perfect description. Congratulations on OCA 2 ✨"
 
-2. **@georgiewebart** · https://www.instagram.com/georgiewebart/p/Dgaw0o5CO8l/
-   Post: "Frames I would choose for my most popular art prints" – her framing picks for each print, with an offer to answer sizing questions (1 Dec).
-   Draft: "This is so genuinely useful – getting the frame and size right is half the battle. Lighter frames are a great shout for renters too, as they're easier to hang without drilling 💖"
+2. **@apartmenttherapy** · https://www.instagram.com/apartmenttherapy/p/Dgps8DdDxlf/
+   Post: Kaitlin's 1929 Denver rental – she thrifts pieces from around the era the building was built and mixes styles into an "eclectic jewel box" (7 Dec).
+   Draft: "Thrifting pieces from around the time the building went up is such a clever way to make a rental feel like it was always yours – 'eclectic jewel box' is exactly right."
 
-3. **@apartmenttherapy** · https://www.instagram.com/apartmenttherapy/p/DgdDMPsjX4G/
-   Post: "2026 Apartment Inspo Wrapped" – a year-in-review joke carousel; "browsing Facebook Marketplace counts as a hobby" (2 Dec).
-   Draft: "Marketplace scrolling absolutely counts as a hobby! Secondhand finds are such a smart way to furnish a rented place – and they come with you when you move."
+3. **@dunelmuk** · https://www.instagram.com/dunelmuk/p/DgqB1gykUqS/
+   Post: Christmas wrapping inspiration – patterned papers, ribbons, fabric fat quarters and tassel trim (7 Dec).
+   Draft: "Wrapping gifts in fabric is such a lovely idea – it looks beautiful under the tree and can be reused next Christmas 🎄"
 
-4. **@habitatuk** · https://www.instagram.com/habitatuk/p/DgcFeShF1Qg/
-   Post: A Christmas dinner table after the meal – "a runaway Brussels sprout, some spilt cream" – speckled stoneware, striped runner and jug (2 Dec).
-   Draft: "A runaway sprout is the true sign of a good dinner 😄 A striped runner and a jug of greenery are such easy ways to make a small table feel festive."
-
-Skipped: @stephkaluza (profile shows "Sorry, this page isn't available" – twice; handle may have changed or account deactivated – check),
-@emmajanepalin (newest post still the 27 Nov shop announcement), @londonrentersunion (nothing in the window; campaign content),
-@georgiewebart Christmas postage notice (selling), @dunelmuk (giveaway, product wishlist, dressing-table ad, year recap – all selling),
-@ikeauk (£29 tree offer – promo; 2026 wrap-up – comments are a boycott thread), @habitatuk Number 42 chairs reel (no context yet),
-@apartmenttherapy 2027 design report (one per account – Marketplace post fits renters better), @ourcuratedabode (grid didn't load).
+Skipped: @stephkaluza (profile still "Sorry, this page isn't available" – third run in a row; handle may have changed – check),
+@charlottejacklin canapé reel (marked "ad – gifted"; her only other recent post already commented on), @georgiewebart (newest is the 3 Dec
+postage notice – selling and outside window), @londonrentersunion (Newham deposit protest reel – campaign content),
+@habitatuk (newest is a @dashdrinks paid partnership), @ikeauk (newest is a 5 Dec product promo; comments are complaints),
+@ourcuratedabode (same shop as the @emmajanepalin post), @dunelmuk chrome-hosting reel (one per account).
