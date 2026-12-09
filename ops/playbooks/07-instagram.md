@@ -99,6 +99,7 @@ Reels (next to prove): Business Suite → Create reel accepts video. Try the sam
 ## Cloud publishing via the Instagram Graph API (live 29 Nov 2026) – the PRIMARY route
 - `tools/ig_publish.py` publishes full-size carousels and Reels from the cloud; no Mac or browser is needed. The token (system user RentedNestPublisher, never expires) is held ONLY in the cloud scheduled task's prompt as IG_TOKEN. Never commit it, log it or put it in a report.
 - Schedule (cloud task "Instagram publisher"): Mon + Fri = next due carousel (`--next`); Wed = a Reel of the most recent carousel with a reel.mp4 (`<slug> --reel`; build it with tools/make_reel.py if missing). Max 1 feed post a day.
+- Catch-up (Dylan, 8 Dec 2026): the same task also runs Tue + Sat at 18:40. It posts only if the Mon/Fri carousel was missed the day before (no posts.json entry posted yesterday, no publish line in ops-daily) and nothing went to the feed that day; otherwise it stops with no log line.
 - The API never cross-posts to Facebook, so Dylan's personal profile is safe by design.
 - The Mac task "Instagram Story links" runs 15 min later and only adds the Story with a link sticker through Business Suite (the API can't do stickers). If the Mac is off, only the Story is missed.
 - If the API returns an auth error, the token was revoked: tell Dylan in one line, and fall back to the browser method above if the Mac is on.
