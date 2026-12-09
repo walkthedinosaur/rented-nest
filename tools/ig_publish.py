@@ -7,6 +7,14 @@ Usage:
   IG_TOKEN=... python3 tools/ig_publish.py <slug>            # publish that entry as a carousel
   IG_TOKEN=... python3 tools/ig_publish.py <slug> --reel     # publish its reel.mp4 as a Reel (shares to feed)
   IG_TOKEN=... python3 tools/ig_publish.py --check           # token/account/quota check, posts nothing
+  python3 tools/ig_publish.py --selftest                     # offline test of the guards below (no token)
+Guards (added 9 Dec 2026, automation engineer) – they run before every publish, whatever the prompt says:
+  1. Already live: if the account's recent media already has this entry (same caption start, same kind –
+     carousel vs Reel), nothing is posted; posts.json is healed with the live date + permalink. This stops a
+     duplicate when a run published but died before its posts.json commit, or a post was made by hand.
+  2. One feed post a day: if anything was published to the feed today (UTC), nothing is posted ("already
+     posted today"). Exit code 0 in both cases, so a catch-up run is always safe to repeat.
+  --force skips guard 2 only (never guard 1). Use it only when Dylan asks for a second post that day.
 Media must already be live on https://therentednest.co.uk/social/<week>/<slug>/ (build + push first).
 Updates posts.json (posted, url / reel_posted, reel_url). Commit + push afterwards.
 API limits: no link stickers, no Facebook cross-post (good – never share to Dylan's personal FB).
@@ -66,6 +74,47 @@ def permalink(mid):
     return call("GET", mid, fields="permalink").get("permalink", "")
 
 
+def norm(text):
+    return " ".join((text or "").split()).lower()[:80]
+
+
+def recent_media(limit=15):
+    return call("GET", f"{IG_ID}/media", fields="id,caption,timestamp,permalink,media_type,media_product_type",
+                limit=limit).get("data", [])
+
+
+def is_reel(m):
+    return m.get("media_product_type") == "REELS" or m.get("media_type") == "VIDEO"
+
+
+def find_live(p, media, reel):
+    """The live media that already carries this entry (same caption start, same kind), or None."""
+    cap = norm(caption(p))
+    if not cap:
+        return None
+    for m in media:
+        if norm(m.get("caption")) == cap and is_reel(m) == reel:
+            return m
+    return None
+
+
+def guard(p, reel, force, today):
+    """Return (stop, message). Records an already-live post in p so posts.json heals itself."""
+    media = recent_media()
+    live = find_live(p, media, reel)
+    if live:
+        day = (live.get("timestamp") or today)[:10]
+        if reel:
+            p["reel_posted"] = p.get("reel_posted") or day; p["reel_url"] = live.get("permalink", "")
+        else:
+            p["posted"] = p.get("posted") if isinstance(p.get("posted"), str) else day; p["url"] = live.get("permalink", "")
+        return True, f"already live – recorded {p['slug']} {'reel' if reel else 'carousel'} {live.get('permalink', '')}"
+    today_posts = [m for m in media if (m.get("timestamp") or "")[:10] == today]
+    if today_posts and not force:
+        return True, f"already posted today ({today_posts[0].get('permalink', '')}) – max 1 feed post a day, nothing published"
+    return False, ""
+
+
 def publish_carousel(p):
     slides = sorted(x.name for x in (SOCIAL / p["week"] / p["slug"]).glob("[0-9][0-9].png"))[:10]
     if len(slides) < 2:
@@ -89,8 +138,45 @@ def publish_reel(p):
     return permalink(mid)
 
 
+def selftest():
+    """Offline test of the guards with a fake API – no token, posts nothing."""
+    global call, caption
+    fake = {"media": []}
+    def fake_call(method, path, **params):
+        if method == "GET" and path.endswith("/media"):
+            return {"data": fake["media"]}
+        raise AssertionError(f"selftest must not call {method} {path}")
+    call, caption = fake_call, (lambda p: p.get("caption", ""))
+    t = "2026-12-09"
+    p = {"slug": "x", "caption": "Stocking fillers under £5\nfor renters  #ad"}
+    # 1 nothing live, nothing today -> go ahead
+    assert guard(dict(p), False, False, t) == (False, "")
+    # 2 same carousel already live (posted yesterday, log lost) -> stop + heal posts.json
+    fake["media"] = [{"caption": "Stocking  fillers under £5 for renters #ad", "timestamp": "2026-12-08T10:00:00+0000",
+                      "permalink": "https://www.instagram.com/p/AAA/", "media_type": "CAROUSEL_ALBUM", "media_product_type": "FEED"}]
+    q = dict(p); stop, msg = guard(q, False, False, t)
+    assert stop and q["posted"] == "2026-12-08" and q["url"].endswith("/AAA/"), (stop, q)
+    # 3 a Reel of the same entry is a different kind -> not "already live"; not today -> go ahead
+    assert guard(dict(p), True, False, t) == (False, "")
+    # 4 something else posted today -> stop; --force lets it through
+    fake["media"] = [{"caption": "Other post", "timestamp": "2026-12-09T08:00:00+0000", "permalink": "P",
+                      "media_type": "CAROUSEL_ALBUM", "media_product_type": "FEED"}]
+    assert guard(dict(p), False, False, t)[0] is True
+    assert guard(dict(p), False, True, t) == (False, "")
+    # 5 Reel already live today -> healed as reel, never re-posted even with --force
+    fake["media"] = [{"caption": p["caption"], "timestamp": "2026-12-09T18:41:00+0000", "permalink": "R",
+                      "media_type": "VIDEO", "media_product_type": "REELS"}]
+    q = dict(p); stop, _ = guard(q, True, True, t)
+    assert stop and q["reel_posted"] == "2026-12-09" and q["reel_url"] == "R"
+    # 6 empty caption never matches
+    assert find_live({"caption": ""}, fake["media"], True) is None
+    print("selftest OK (6 cases)")
+
+
 def main():
     a = sys.argv[1:]
+    if "--selftest" in a:
+        selftest(); return
     if "--check" in a:
         print(call("GET", IG_ID, fields="username,followers_count,media_count"))
         print(call("GET", f"{IG_ID}/content_publishing_limit", fields="quota_usage,config"))
@@ -106,7 +192,12 @@ def main():
     else:
         slug = next(x for x in a if not x.startswith("--"))
         p = next(x for x in items if x["slug"] == slug)
-    if "--reel" in a:
+    reel = "--reel" in a
+    stop, msg = guard(p, reel, "--force" in a, today)
+    if stop:
+        POSTS.write_text(json.dumps(d, indent=2, ensure_ascii=False))
+        print(msg); return
+    if reel:
         url = publish_reel(p); p["reel_posted"] = today; p["reel_url"] = url
     else:
         url = publish_carousel(p); p["posted"] = today; p["url"] = url
