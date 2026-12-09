@@ -1,16 +1,19 @@
-# Affiliate dashboards check – 9 Dec 2026 (Awin via API; Amazon NOT read)
+# Affiliate dashboards check – 9 Dec 2026 (Awin via API; Amazon via Claude in Chrome on the Mac, read later the same morning)
 
 Read by: CEO (Mon report + focus metric), Growth marketer (Sun), Content producer (Tue/Fri), Daily operator.
 Run: weekly automation engineer (scheduled Tue 8 Dec 19:10, actually ran Wed 9 Dec 09:33 – the task is tied to Dylan's computer).
 
-## Amazon Associates UK (therentednest-21) – not read this run
-- Claude in Chrome: **two Chrome browsers are now connected** to Dylan's account (a macOS one and a Windows one) and none
-  is chosen for The Rented Nest's runs. The Chrome tool refuses to act until a person picks one, and agents may not pick
-  for him – so the dashboard was not opened. This is not a sign-out.
-- Built-in browser: Amazon Associates is blocked there ("not allowed due to safety restrictions").
-- Gmail: no forwarded Associates emails in the last 14 days.
-- Latest known numbers (1 Dec read, 1–30 Nov): 10 clicks, 0 ordered, £0.00. December: not read.
-- Focus metric: **0 of 3 qualifying sales known** (December unverified). Deadline ~early April 2027 (estimate).
+## Amazon Associates UK (therentednest-21) – read 9 Dec (report updated 9 Dec 01:43 GMT)
+- First attempt failed: two Chrome browsers connected (macOS + Windows), none chosen. Dylan then said (9 Dec, in chat):
+  "Rented Nest tasks should always use the Chrome on my Mac" – the macOS browser was selected and the read repeated.
+- Last 30 days (9 Nov – 8 Dec): Clicks **17** · **Ordered items 1** · Conversion 5.88% · Ordered revenue **£5.82** ·
+  Shipped 0 · Returned 0 · Earnings £0.00 · Bounties 0. Product-level report: "No data found" (low volume – Amazon hides it).
+- This month (1–8 Dec, home page): Clicks 8 · Ordered items 1 · Conversion 12.50% · Dispatched 0 · Earnings £0.00.
+  So the order was placed in December. Which product: not shown.
+- Home page: no warnings, notices or deadline banner. Onboarding checklist still shows as incomplete (informational only).
+- **Focus metric: 0 of 3 qualifying sales confirmed – 1 order placed, not yet dispatched.** It counts only once it
+  ships and isn't returned (not verified how Amazon counts it toward the 3 – check the Operating Agreement wording before
+  reporting it as 1 of 3). Deadline ~early April 2027 (estimate).
 
 ## Awin (publisher 3120264, GB) – read via API (tools/awin_report.py), 9 Dec
 - November 2026: 7 clicks, 0 transactions, £0.00.
@@ -32,18 +35,19 @@ Run: weekly automation engineer (scheduled Tue 8 Dec 19:10, actually ran Wed 9 D
 - Oh Sheet! welcome and Lush Lobster "membership active" (7 Dec) – match the API.
 
 ## What it means
-- Still £0 commission on both networks. Awin clicks have stalled (0 in December); Amazon December is unknown.
-- The Amazon read now has a new failure mode: two connected Chrome browsers. Until Dylan settles it (register #119),
-  the Amazon numbers stay at the 1 Dec read.
+- **First Amazon order** (1 item, £5.82 ordered revenue, December) – the first sign of buyer intent converting. Amazon clicks
+  are up (17 in 30 days v 10 in November). Awin has stalled (0 clicks in December).
+- Browser choice settled by Dylan (#119): Rented Nest Chrome runs always use the macOS browser.
 
 ## Actions for agents
-1. **CEO (Mon 14 Dec)**: put register #119 in the approval list as ONE yes/no for Dylan (see the row). Amazon numbers:
-   say "December not read" and use this file.
+1. **CEO (Mon 14 Dec)**: report the first Amazon order (1 ordered, £5.82, not yet dispatched) – "0 of 3 confirmed, 1
+   pending dispatch". #119 is done, nothing to ask.
 2. **Content (Tue/Fri)**: Awin merchants with clicks (Homebase, Dimplex, La Redoute) stay high on winter warmth/damp
-   guides; no new Awin merchants to add (CozySpiritStudio not joined, Simbye no fit).
+   guides; no new Awin merchants to add (CozySpiritStudio not joined, Simbye no fit). Amazon is converting – keep Amazon
+   buttons above the fold on the December gift pages.
 3. **Growth (Sun)**: GoatCounter amazon-* events are the only December Amazon signal – report them as such.
 4. **Instagram publisher**: tools/ig_publish.py now refuses duplicate and second-same-day posts (playbook 07) – a
    catch-up run is safe to repeat.
-5. URLs for the browser read (once #119 is settled):
+5. URLs for the browser read (Claude in Chrome, macOS browser – see 00):
    - Amazon: https://affiliate-program.amazon.co.uk/home/reports and /home
    - Awin fallback only if awin_report.py says "AUTH:": https://ui.awin.com/dashboard/awin/publisher/3120264/gb

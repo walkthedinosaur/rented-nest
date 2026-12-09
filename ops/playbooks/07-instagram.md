@@ -103,6 +103,8 @@ Reels (next to prove): Business Suite → Create reel accepts video. Try the sam
 - The Mac task "Instagram Story links" runs 15 min later and only adds the Story with a link sticker through Business Suite (the API can't do stickers). If the Mac is off, only the Story is missed.
 - If the API returns an auth error, the token was revoked: tell Dylan in one line, and fall back to the browser method above if the Mac is on.
 - The browser carousel method above is now the fallback only.
+- Chrome browser (Dylan, 9 Dec 2026): if several Chrome browsers are connected and none is selected, select the macOS
+  one (select_browser); never the Windows one; no macOS browser or more than one → stop and say so. Rule in 00.
 - Safety guards (9 Dec 2026): before every publish, `ig_publish.py` reads the account's last 15 posts. (1) If this entry
   is already live (same caption start, same kind – carousel or Reel), it posts nothing and records the live date and
   permalink in posts.json – commit that. (2) If anything was already posted to the feed today (UTC), it posts nothing and

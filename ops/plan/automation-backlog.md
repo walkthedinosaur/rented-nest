@@ -5,7 +5,8 @@ item removes. Do the top item end-to-end each week (build, prove, document); re-
 
 | Rank | Item | What it removes | Status |
 |---|---|---|---|
-| 1 | **Chrome browser choice for unattended runs** – two Chrome browsers connected (macOS + Windows), none selected; the Chrome tool won't act until a person picks | Failed Amazon reads (9 Dec), possible missed Story stickers / comment drafts | ONE yes/no for Dylan (register #119). On yes: add the "select the macOS browser, never Windows" rule to 00 + 07 (as Saddle & Sundry already has) |
+| – | ~~Chrome browser choice for unattended runs~~ | | DONE 9 Dec – Dylan: always the Mac Chrome; rule in 00 + 07 (#119) |
+| 1 | **Repo push access for this task** (#121) | Every automation-engineer run is lost until fixed | Dylan, one chat on claude.ai |
 | 2 | Instagram publisher misses slots on "usage limit reached" (Fri 4 + Mon 7 Dec) and catch-ups are manual | Missed posts; risk of double posts during catch-up | PART DONE 9 Dec – duplicate + 1-a-day guards in ig_publish.py (#120), so any catch-up is safe. Still open: an automatic same-day retry. Needs a task change (extra catch-up slot) = Dylan's call; raise only if another slot is missed |
 | 3 | Feed carousels fully on the Graph API; retire the browser fallback | Mac dependency for feed posts | WAITING – review Tue 15 Dec (cloud runs 30 Nov – 14 Dec). So far: 30 Nov OK, 2 Dec Reel OK, 4 + 7 Dec failed on usage limit (not API faults) |
 | 4 | This weekly task is tied to Dylan's computer (bound device) – the Tue 8 Dec 19:10 run only started Wed 09:33 | Late affiliate numbers | Only the Amazon read needs the computer, and it is blocked anyway (#119). Moving it to the cloud = task change, Dylan's call – propose in the CEO list only if it slips again |
@@ -33,3 +34,4 @@ moved to the cloud this run: every move is a task change that needs Dylan's yes 
 - 1 Dec 2026 (later): live run with Dylan's token OK – `--check` 7 joined programmes; report matched the Chrome dashboard (YTD 19 clicks, 0 sales; Nov 7 clicks). Remaining: Dylan pastes the token line into the 2 task prompts (#111); renewal by 22 Feb 2027 (#113).
 - 9 Dec 2026: Awin read from the cloud with the prompt token – first fully unattended Awin read (no browser). Amazon not
   read: two Chrome browsers connected (#119). Built ig_publish.py guards (#120): selftest 6/6, live 401 path checked.
+- 9 Dec 2026 (later): Dylan chose the Mac Chrome (#119); Amazon read OK – first order (1 item, £5.82, Dec). Push still refused (#121).

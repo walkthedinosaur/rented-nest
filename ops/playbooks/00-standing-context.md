@@ -37,6 +37,9 @@ consulted ONLY on things that cost money, and on actions the safety rules reserv
   static/social/ → therentednest.co.uk/social/ (noindex); Dylan schedules them. Bio link page: /links.
 
 - Affiliate dashboards (from 30 Nov 2026): Claude in Chrome on Dylan's Mac is signed in to Amazon Associates and Awin (read-only use: reports only – never change settings, join programmes or accept terms). URLs + latest numbers: ops/reports/affiliate-check-*.md. Only reachable when the Mac is on; otherwise use the forwarded emails.
+  Browser choice (Dylan, 9 Dec 2026: "Rented Nest tasks should always use the Chrome on my Mac"): if Claude in Chrome says
+  several browsers are connected and none is selected, call select_browser with the browser whose platform is macOS. Never
+  use the Windows browser. If there is no macOS browser, or more than one, stop and say so.
   Awin from the cloud (1 Dec 2026): `AWIN_TOKEN=… python3 tools/awin_report.py` prints last month, this month, YTD by merchant and joined/pending programmes via the read-only Awin API (no browser). The token goes ONLY in scheduled-task prompts, never the repo. Until a run has the token, or if it exits "AUTH:", use the browser read. Backlog of automation work: ops/plan/automation-backlog.md.
 
 ## Website look (Dylan, 7 Dec 2026)
