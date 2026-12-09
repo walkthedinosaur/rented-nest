@@ -1,6 +1,6 @@
 # Instagram comment drafts – 2026-12-08 (Tue)
 
-Drafted by the Social agent. Awaiting Dylan's approval – nothing posted yet.
+Drafted by the Social agent. Dylan approved all 3 ("post all"); all 3 POSTED 9 Dec via the built-in browser and logged in comments-log.md.
 Window: posts from 5–8 Dec. Only one usable post from the five core accounts, so 2 more came from other followed accounts.
 
 1. **@emmajanepalin** · https://www.instagram.com/emmajanepalin/p/Dgnog-vCB0M/
