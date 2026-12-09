@@ -37,11 +37,11 @@ Run: weekly automation engineer (scheduled Tue 8 Dec 19:10, actually ran Wed 9 D
 ## What it means
 - **First Amazon order** (1 item, £5.82 ordered revenue, December) – the first sign of buyer intent converting. Amazon clicks
   are up (17 in 30 days v 10 in November). Awin has stalled (0 clicks in December).
-- Browser choice settled by Dylan (#119): Rented Nest Chrome runs always use the macOS browser.
+- Browser choice settled by Dylan (#120): Rented Nest Chrome runs always use the macOS browser.
 
 ## Actions for agents
 1. **CEO (Mon 14 Dec)**: report the first Amazon order (1 ordered, £5.82, not yet dispatched) – "0 of 3 confirmed, 1
-   pending dispatch". #119 is done, nothing to ask.
+   pending dispatch". #120 is done, nothing to ask.
 2. **Content (Tue/Fri)**: Awin merchants with clicks (Homebase, Dimplex, La Redoute) stay high on winter warmth/damp
    guides; no new Awin merchants to add (CozySpiritStudio not joined, Simbye no fit). Amazon is converting – keep Amazon
    buttons above the fold on the December gift pages.

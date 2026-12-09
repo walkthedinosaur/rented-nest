@@ -5,11 +5,11 @@ item removes. Do the top item end-to-end each week (build, prove, document); re-
 
 | Rank | Item | What it removes | Status |
 |---|---|---|---|
-| – | ~~Chrome browser choice for unattended runs~~ | | DONE 9 Dec – Dylan: always the Mac Chrome; rule in 00 + 07 (#119) |
-| 1 | **Repo push access for this task** (#121) | Every automation-engineer run is lost until fixed | Dylan, one chat on claude.ai |
-| 2 | Instagram publisher misses slots on "usage limit reached" (Fri 4 + Mon 7 Dec) and catch-ups are manual | Missed posts; risk of double posts during catch-up | PART DONE 9 Dec – duplicate + 1-a-day guards in ig_publish.py (#120), so any catch-up is safe. Still open: an automatic same-day retry. Needs a task change (extra catch-up slot) = Dylan's call; raise only if another slot is missed |
+| – | ~~Chrome browser choice for unattended runs~~ | | DONE 9 Dec – Dylan: always the Mac Chrome; rule in 00 + 07 (#120) |
+| 1 | **Repo push access for this task** (#122) | Every automation-engineer run is lost until fixed | Dylan, one chat on claude.ai |
+| 2 | Instagram publisher misses slots on "usage limit reached" (Fri 4 + Mon 7 Dec) and catch-ups are manual | Missed posts; risk of double posts during catch-up | PART DONE 9 Dec – duplicate + 1-a-day guards in ig_publish.py (#121), so any catch-up is safe. Still open: an automatic same-day retry. Needs a task change (extra catch-up slot) = Dylan's call; raise only if another slot is missed |
 | 3 | Feed carousels fully on the Graph API; retire the browser fallback | Mac dependency for feed posts | WAITING – review Tue 15 Dec (cloud runs 30 Nov – 14 Dec). So far: 30 Nov OK, 2 Dec Reel OK, 4 + 7 Dec failed on usage limit (not API faults) |
-| 4 | This weekly task is tied to Dylan's computer (bound device) – the Tue 8 Dec 19:10 run only started Wed 09:33 | Late affiliate numbers | Only the Amazon read needs the computer, and it is blocked anyway (#119). Moving it to the cloud = task change, Dylan's call – propose in the CEO list only if it slips again |
+| 4 | This weekly task is tied to Dylan's computer (bound device) – the Tue 8 Dec 19:10 run only started Wed 09:33 | Late affiliate numbers | Only the Amazon read needs the computer, and it is blocked anyway (#120). Moving it to the cloud = task change, Dylan's call – propose in the CEO list only if it slips again |
 | 5 | Story link stickers still need the Mac (Business Suite in Chrome) | Missed Stories when the Mac is off | NO API ROUTE – the Graph API can't add link stickers |
 | 6 | Amazon Associates numbers need a browser | Mac dependency for the focus metric | NO API for new accounts (PA-API needs qualifying sales); Amazon is blocked in the built-in browser. Fallback: forwarded Associates emails (none in the last 14 days) |
 | 7 | Other DYLAN rows (#34 Bing sign-in, #53 Pin Spacing, #68 indexing requests) | Small one-off asks | Low value; leave in the CEO list |
@@ -33,5 +33,5 @@ moved to the cloud this run: every move is a task change that needs Dylan's yes 
   missing-token path); live call to api.awin.com returns 401 without a token and the tool exits with the fallback message.
 - 1 Dec 2026 (later): live run with Dylan's token OK – `--check` 7 joined programmes; report matched the Chrome dashboard (YTD 19 clicks, 0 sales; Nov 7 clicks). Remaining: Dylan pastes the token line into the 2 task prompts (#111); renewal by 22 Feb 2027 (#113).
 - 9 Dec 2026: Awin read from the cloud with the prompt token – first fully unattended Awin read (no browser). Amazon not
-  read: two Chrome browsers connected (#119). Built ig_publish.py guards (#120): selftest 6/6, live 401 path checked.
-- 9 Dec 2026 (later): Dylan chose the Mac Chrome (#119); Amazon read OK – first order (1 item, £5.82, Dec). Push still refused (#121).
+  read: two Chrome browsers connected (#120). Built ig_publish.py guards (#121): selftest 6/6, live 401 path checked.
+- 9 Dec 2026 (later): Dylan chose the Mac Chrome (#120); Amazon read OK – first order (1 item, £5.82, Dec). Push still refused (#122).
