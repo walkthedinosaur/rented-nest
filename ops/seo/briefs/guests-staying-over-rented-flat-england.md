@@ -1,6 +1,6 @@
 # Brief: Can my landlord stop guests staying over? (Christmas visitors, partners, family – England, renter's side)
 Written: 2026-12-02 (SEO run) · For: a Thu QUESTIONS run (Thu 3 or 10 Dec – SEASONAL, best live by ~12 Dec so it can be
-found before people host over Christmas) · Status: UNWRITTEN
+found before people host over Christmas) · Status: PUBLISHED 10 Dec 2026 (Thu QUESTIONS run) – facts re-checked on Shelter/GOV.UK that day
 Suggested slug: /guides/guests-staying-over-rented-flat-england.html · Label: Renting tips · ads: optional – only natural
 fits for hosting in a small flat (e.g. a folding guest bed or air bed, spare bedding storage). Keep it to 2–3 buttons max;
 the page is an answer page first.

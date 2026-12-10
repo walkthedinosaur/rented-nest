@@ -1,6 +1,6 @@
 # Brief: Can't get a guarantor? Renting in England after the 1 May 2026 rules (renter's side)
 Written: 2026-12-09 (SEO run, requested by growth review 6 Dec) · For: Thu QUESTIONS run 17 Dec (or the next run that can
-fetch GOV.UK/Shelter) · Status: UNWRITTEN
+fetch GOV.UK/Shelter) · Status: PUBLISHED 10 Dec 2026 (Thu QUESTIONS run, register #119 early) – facts re-checked on Shelter/GOV.UK that day
 Suggested slug: /guides/no-guarantor-renting-england.html · Label: Renting rules · ads: none (answer page; YMYL)
 
 ## Target query

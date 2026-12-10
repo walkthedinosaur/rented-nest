@@ -88,8 +88,8 @@ Status: [ ] not started · [b] brief written · [x] published. Volumes not verif
   (already a full h2 + 2 FAQs on the condensation guide; SC query "landlord responsibility ventilation" pos 83 is a ranking problem there – don't split it)
 
 ## SEO run 2 Dec (cloud; Search Console not read)
-- [b] can my landlord stop me having guests uk (brief guests-staying-over-rented-flat-england.md) – SERP MSE forum ×2, Legislate, Landlord Law Blog (Jan 2023, pre-RRA), a Canadian site, co-living/agent blogs; no Shelter/CA answer page. Seasonal (Christmas guests).
+- [x] can my landlord stop me having guests uk (PUBLISHED 10 Dec 2026, /guides/guests-staying-over-rented-flat-england.html) (brief guests-staying-over-rented-flat-england.md) – SERP MSE forum ×2, Legislate, Landlord Law Blog (Jan 2023, pre-RRA), a Canadian site, co-living/agent blogs; no Shelter/CA answer page. Seasonal (Christmas guests).
 - Skipped 2 Dec: "landlord refusing to fix boiler in winter" (no-heating-hot-water-landlord-england already covers it; Shelter, CA and councils own the SERP).
 
 ## SEO run 9 Dec (cloud; Search Console not read)
-- [b] can't get a guarantor / no guarantor renting uk (brief no-guarantor-renting-england.md) – 3 MSE threads in 2 weeks; SERP Shelter (good, June 2026), Advicenow, Citizens Advice (2020, pre-cap), student/agent/bank blogs; few reflect the 1 May 2026 one-month rent-in-advance cap. Angle: post-May options in order.
+- [x] can't get a guarantor / no guarantor renting uk (PUBLISHED 10 Dec 2026, /guides/no-guarantor-renting-england.html) (brief no-guarantor-renting-england.md) – 3 MSE threads in 2 weeks; SERP Shelter (good, June 2026), Advicenow, Citizens Advice (2020, pre-cap), student/agent/bank blogs; few reflect the 1 May 2026 one-month rent-in-advance cap. Angle: post-May options in order.
