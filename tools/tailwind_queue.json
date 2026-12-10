@@ -419,5 +419,12 @@
    "v3-arrears-paid": "6b11440f27CsfP_XUQvbQ"
   },
   "window": "Thu 24 Dec 19:04 to Sun 27 Dec 19:00 UK, one a day (create_post / schedule_post, useNextOpenSlot). Sat 26 is the first carousel test pin (#116); slides defined in tools/carousel-jan-sales.json."
+ },
+ "questions_2026_12_10_drafts": {
+  "drafts_created": {
+   "v3-noguar-options": "6b1a7fa1xs3GTIc-oMoyG",
+   "v3-guests-xmas": "6b1a7fa2UT5RheESyDUc_"
+  },
+  "note": "Thu QUESTIONS drafts, Renting Tips UK board. v3-noguar-options has no Ad (page ads: none); v3-guests-xmas starts 'Ad – ' (page has 3 Amazon cards). Guests pin is Christmas-seasonal but the queue is full to Sun 27 Dec – Tue/Fri runs decide whether it still fits (7-day rule) or waits for a generic angle."
  }
 }
