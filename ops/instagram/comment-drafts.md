@@ -1,6 +1,6 @@
 # Instagram comment drafts – 2026-12-11 (Fri)
 
-Drafted by the Social agent. Awaiting Dylan's approval – nothing posted yet.
+Drafted by the Social agent. Dylan approved all 5 ("post them all"); all 5 POSTED 11 Dec via the built-in browser and logged in comments-log.md.
 Window: posts from 8–11 Dec. Two usable posts from the five core accounts, so 3 more came from other followed accounts.
 
 1. **@charlottejacklin** · https://www.instagram.com/charlottejacklin/p/DgxG9Xljb_7/
