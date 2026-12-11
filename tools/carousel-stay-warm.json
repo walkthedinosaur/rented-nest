@@ -1,0 +1,35 @@
+[
+ {
+  "slug": "v3-sw-slide-throw",
+  "layout": "split",
+  "palette": "forest",
+  "font": "playfair",
+  "label": "Stay warm · 1 of 3",
+  "headline": "A heated throw",
+  "sub": "The sofa version: wrap up for an evening without heating the whole flat",
+  "photo": "1600369672770-985fd30004eb.jpg",
+  "guide": "/guides/stay-warm-cold-rented-flat-uk.html#a-heated-throw"
+ },
+ {
+  "slug": "v3-sw-slide-blanket",
+  "layout": "arch",
+  "palette": "cream",
+  "font": "dmserif",
+  "label": "Stay warm · 2 of 3",
+  "headline": "An electric blanket",
+  "sub": "Warms the bed before you get in – look for auto-off and several heat settings",
+  "photo": "1766245456897-5c86726d084d.jpg",
+  "guide": "/guides/stay-warm-cold-rented-flat-uk.html#an-electric-blanket"
+ },
+ {
+  "slug": "v3-sw-slide-radiator",
+  "layout": "frame",
+  "palette": "terracotta",
+  "font": "archivo",
+  "label": "Stay warm · 3 of 3",
+  "headline": "An oil-filled radiator",
+  "sub": "Gentle heat for the room you sit in – a thermostat and timer stop it running flat out",
+  "photo": "1669725341213-7379ff6c90d5.jpg",
+  "guide": "/guides/stay-warm-cold-rented-flat-uk.html#an-oil-filled-radiator-with-a-thermostat-and-timer"
+ }
+]
