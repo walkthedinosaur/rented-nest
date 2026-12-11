@@ -426,5 +426,18 @@
    "v3-guests-xmas": "6b1a7fa2UT5RheESyDUc_"
   },
   "note": "Thu QUESTIONS drafts, Renting Tips UK board. v3-noguar-options has no Ad (page ads: none); v3-guests-xmas starts 'Ad – ' (page has 3 Amazon cards). Guests pin is Christmas-seasonal but the queue is full to Sun 27 Dec – Tue/Fri runs decide whether it still fits (7-day rule) or waits for a generic angle."
+ },
+ "batch_2026_12_11_content": {
+  "post_ids": {
+   "v3-xdec-takedown11": "6b1bd1caSptwj6wQVqk3x",
+   "v3-cmd-nopeel": "6b1bd1d15qdREFfEc4UZ6",
+   "v3-sw-carousel (carousel: cover + v3-sw-slide-throw, -blanket, -radiator)": "6b1bd1dbRP95jrI0HQc4n",
+   "v3-mw-quick11": "6b1bd1e3vka19NnK_7pow",
+   "v3-dp-excluder": "6b1bd1eaAOcNPIMHxLZaU",
+   "v3-jan-realprice": "6b1bd1f2nBAig-_gBoDTy",
+   "v3-dehum-coldbed": "6b1bd1faTM1i1GC4yO8vA"
+  },
+  "window": "Mon 28 Dec 19:01 to Sun 3 Jan 19:00 UK, one a day (create_post one at a time, useNextOpenSlot). Wed 30 Dec is the second carousel test pin (#116); slides in tools/carousel-stay-warm.json.",
+  "note": "Drafts still waiting: v3-noguar-options (schedule first on Tue 15 Dec run, slot Mon 4 Jan) and v3-guests-xmas (Christmas angle – stale after 27 Dec, leave unscheduled)."
  }
 }
