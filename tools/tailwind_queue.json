@@ -441,7 +441,12 @@
   "note": "Drafts still waiting: v3-noguar-options (schedule first on Tue 15 Dec run, slot Mon 4 Jan) and v3-guests-xmas (Christmas angle – stale after 27 Dec, leave unscheduled)."
  },
  "batch_2026_12_15_content": {
-  "post_ids": {},
+  "post_ids": {
+   "v3-bedstore-carousel (carousel: cover + v3-bs-slide-rail, -drawers, -vacuum)": "6b211642xMj_5AJD-RhlV",
+   "v3-mould-report4": "6b211647ur2vZfyeM6ZJj",
+   "v3-moveout-timeline": "6b21164dN-7mExR0ZXsUz",
+   "v3-noguar-options (draft from 10 Dec, scheduled)": "6b1a7fa1xs3GTIc-oMoyG"
+  },
   "window": "Tue 5 Jan to Fri 8 Jan 2027, one a day (create_post one at a time, useNextOpenSlot). Tue 5 is the third carousel test pin (#116); slides in tools/carousel-bedroom-storage.json.",
   "note": "v3-guests-xmas (6b1a7fa2UT5RheESyDUc_): DO NOT SCHEDULE – Christmas-angled, missed window (growth review 13 Dec). Left as a draft, not deleted."
  }
