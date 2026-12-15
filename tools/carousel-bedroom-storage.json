@@ -1,0 +1,35 @@
+[
+ {
+  "slug": "v3-bs-slide-rail",
+  "layout": "split",
+  "palette": "cream",
+  "font": "dmserif",
+  "label": "Small bedroom · 1 of 3",
+  "headline": "A freestanding clothes rail",
+  "sub": "Extra hanging space against any wall – nothing fixed, and it moves with you",
+  "photo": "1540221652346-e5dd6b50f3e7.jpg",
+  "guide": "/guides/small-bedroom-storage-no-drill-uk.html#a-freestanding-clothes-rail-with-a-shelf"
+ },
+ {
+  "slug": "v3-bs-slide-drawers",
+  "layout": "arch",
+  "palette": "blush",
+  "font": "space",
+  "label": "Small bedroom · 2 of 3",
+  "headline": "Under-bed drawers on wheels",
+  "sub": "The biggest empty space in the room – and boxes on moving day",
+  "photo": "1786398018337-cf17a56fad25.jpg",
+  "guide": "/guides/small-bedroom-storage-no-drill-uk.html#under-bed-drawers-on-wheels"
+ },
+ {
+  "slug": "v3-bs-slide-vacuum",
+  "layout": "overlay",
+  "palette": "forest",
+  "font": "archivo",
+  "label": "Small bedroom · 3 of 3",
+  "headline": "Vacuum storage bags",
+  "sub": "Squash the spare duvet and summer clothes – make sure they're fully dry first",
+  "photo": "1604176354204-9268737828e4.jpg",
+  "guide": "/guides/small-bedroom-storage-no-drill-uk.html#vacuum-storage-bags"
+ }
+]

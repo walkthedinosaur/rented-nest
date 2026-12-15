@@ -439,5 +439,10 @@
   },
   "window": "Mon 28 Dec 19:01 to Sun 3 Jan 19:00 UK, one a day (create_post one at a time, useNextOpenSlot). Wed 30 Dec is the second carousel test pin (#116); slides in tools/carousel-stay-warm.json.",
   "note": "Drafts still waiting: v3-noguar-options (schedule first on Tue 15 Dec run, slot Mon 4 Jan) and v3-guests-xmas (Christmas angle – stale after 27 Dec, leave unscheduled)."
+ },
+ "batch_2026_12_15_content": {
+  "post_ids": {},
+  "window": "Tue 5 Jan to Fri 8 Jan 2027, one a day (create_post one at a time, useNextOpenSlot). Tue 5 is the third carousel test pin (#116); slides in tools/carousel-bedroom-storage.json.",
+  "note": "v3-guests-xmas (6b1a7fa2UT5RheESyDUc_): DO NOT SCHEDULE – Christmas-angled, missed window (growth review 13 Dec). Left as a draft, not deleted."
  }
 }
