@@ -2,7 +2,7 @@
 Trigger: every Thursday ~10:15 UK.
 Inputs: ops/playbooks/05-plan-register.md, ops/seo/target-queries.md, unwritten briefs in ops/seo/briefs/, latest
 ops/reports/growth-*.md and community-*.md, content/guides/.
-Output: 2 new renter-question pages live, owned register items done and ticked, one log entry.
+Output: 2 new renter-question pages live, 2 Instagram carousels ready (Thu + Sun), owned register items done and ticked, one log entry.
 Goal: grow the renter-question SEO cluster to 30–50 pages by mid-January 2027. Pins are secondary.
 (Moved here from the scheduled-task prompt on 19 Oct 2026 so it can be fixed like every other playbook.)
 
@@ -45,8 +45,17 @@ Goal: grow the renter-question SEO cluster to 30–50 pages by mid-January 2027.
     Tue/Fri content runs schedule pins (fresh v3 designs – see 03 step 13) under the 1-a-day limit and 7-day spacing rule (growth plan, reset 30 Oct).
     Same pin rules and checks as 03 steps 13–14.
 
+## D2. Instagram (added 17 Dec 2026 – Dylan: "I want the renter questions to be posted to Instagram as well")
+11a. Make one carousel per new page, same format and rules as 07 steps 2–4b (tips only from the page, no prices, no
+    new claims, "General information, not legal advice" in the sub line and caption, "#ad" line only if the page has
+    affiliate links, story_hook, make_ig.py + make_reel.py). Add "kind": "renter-question" to each posts.json entry.
+    Days: the first page posts THIS Thursday (day = today), the second on Sunday (day = this Sunday); week = this
+    week's Monday. If a page isn't ready in time, give it the next free Thu/Sun. Max 1 feed post a day, never the same
+    guide twice in 14 days. The cloud "Instagram publisher" posts Thu + Sun at 18:40, so slides must be live (build,
+    push, check 01.png returns 200) before 18:00.
+
 ## E. Log
-12. Append a 3-line entry to ops/reports/content-log.md (pages added + register items ticked, pins, credits left and
+12. Append a 3-line entry to ops/reports/content-log.md (pages added + register items ticked, pins, IG posts + days, credits left and
     any playbook fix), commit and push. Only message Dylan if something failed.
 
 Quality rules: never invent stats, prices, quotes or sources; never claim testing; say "not verified" where unsure.
