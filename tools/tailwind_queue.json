@@ -449,5 +449,13 @@
   },
   "window": "Tue 5 Jan to Fri 8 Jan 2027, one a day (create_post one at a time, useNextOpenSlot). Tue 5 is the third carousel test pin (#116); slides in tools/carousel-bedroom-storage.json.",
   "note": "v3-guests-xmas (6b1a7fa2UT5RheESyDUc_): DO NOT SCHEDULE – Christmas-angled, missed window (growth review 13 Dec). Left as a draft, not deleted."
+ },
+ "drafts_2026_12_17_questions": {
+  "post_ids": {
+   "v3-pests-mice-who": "6b23b800ZK2mfm24S7eQg",
+   "v3-newtenancy-sign": "6b23b801epW-dENAhjurQ"
+  },
+  "status": "DRAFT (unscheduled) – Thu QUESTIONS run; Tue/Fri content runs schedule them under the 1-a-day + 7-day rules",
+  "note": "Mice pest guide pin carries 'Ad – ' (guide has Amazon cards); tenancy agreement guide is ads: none so no Ad."
  }
 }
