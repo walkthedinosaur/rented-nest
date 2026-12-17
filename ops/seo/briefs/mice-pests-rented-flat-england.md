@@ -1,5 +1,5 @@
 # Brief: Mice (or other pests) in a rented flat – who has to deal with it? (England, renter's side)
-Written: 2026-11-25 (SEO run) · For: a Tue/Thu/Fri run · Status: UNWRITTEN
+Written: 2026-11-25 (SEO run) · For: a Tue/Thu/Fri run · Status: PUBLISHED 17 Dec 2026 (Thu QUESTIONS run)
 Suggested slug: /guides/mice-pests-rented-flat-england.html · Label: Repairs & damp · ads: optional – only natural fits
 (e.g. steel-wool/gap filler for small holes you're allowed to fill, sealed food storage boxes, humane traps). No poison
 recommendations; never imply DIY treatment replaces the landlord's repair.

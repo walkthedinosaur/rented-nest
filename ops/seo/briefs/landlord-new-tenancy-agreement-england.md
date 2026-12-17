@@ -1,5 +1,5 @@
 # Brief: Landlord wants me to sign a new tenancy agreement – do I have to? (England)
-Written: 2026-11-19 (SEO run, catch-up for Wed 18 Nov) · For: a Thu QUESTIONS run · Status: UNWRITTEN
+Written: 2026-11-19 (SEO run, catch-up for Wed 18 Nov) · For: a Thu QUESTIONS run · Status: PUBLISHED 17 Dec 2026 (Thu QUESTIONS run)
 Suggested slug: /guides/landlord-new-tenancy-agreement-england.html · Label: Renting rules · `ads: none`
 
 ## Target query

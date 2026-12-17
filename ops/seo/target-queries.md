@@ -68,7 +68,7 @@ Status: [ ] not started · [b] brief written · [x] published. Volumes not verif
 
 ## Briefed 19 Nov (catch-up SEO run for 18 Nov)
 - [x] landlord selling house do i have to move out (brief landlord-selling-house-tenant-rights-england.md) – SERP agents/solicitors/landlord press + Shelter
-- [b] landlord wants me to sign a new tenancy agreement (brief landlord-new-tenancy-agreement-england.md) – community 15 Nov Q6
+- [x] landlord wants me to sign a new tenancy agreement (brief landlord-new-tenancy-agreement-england.md) – community 15 Nov Q6 – PUBLISHED 17 Dec 2026
 - [b] how often can a landlord do inspections (brief how-often-landlord-inspect-england.md) – SERP all landlord/agent-side; community 10 Nov Q9 + 15 Nov Q3
 - FAQs added (not new pages): "landlord asked me to suggest a fair rent" (rent-rise guide), "old deposit never collected"
   (move-out checklist), "giving notice when buying a house" + "students in a shared house giving notice" (give-notice guide)
@@ -82,7 +82,7 @@ Status: [ ] not started · [b] brief written · [x] published. Volumes not verif
   small flat" (Livingetc, Real Homes, Ideal Home), "radiator vs window airer" (retailers + Ideal Home).
 
 ## SEO run 25 Nov (cloud; Search Console not read)
-- [b] mice in rented flat landlord responsibility uk (brief mice-pests-rented-flat-england.md) – SERP landlord insurers (Simply Business, Hiscox), Landlord Law Blog, CA, Shelter
+- [x] mice in rented flat landlord responsibility uk (brief mice-pests-rented-flat-england.md) – SERP landlord insurers (Simply Business, Hiscox), Landlord Law Blog, CA, Shelter – PUBLISHED 17 Dec 2026
 - [x] landlord says i owe rent arrears but i have paid (brief rent-arrears-but-paid-england.md) – community 22 Nov Q1; SERP CA "paying off arrears" + Which? landlord-side
 - Skipped 25 Nov: "can i withhold rent for repairs" (Shelter ×4 + Citizens Advice own it), "landlord responsibility extractor fan" as a new page
   (already a full h2 + 2 FAQs on the condensation guide; SC query "landlord responsibility ventilation" pos 83 is a ranking problem there – don't split it)
