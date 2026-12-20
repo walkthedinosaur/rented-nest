@@ -50,6 +50,12 @@ Output: new pins queued to ~6 days ahead, up to 2 new pages live, owned register
     next run with the built-in browser (note it in register #18).
 
 ## E. Pins
+10a. Credits first (added 20 Dec 2026): call get_account_usage before designing any pin. Below 40 credits = skip steps
+    11–14 and 18 (no renders, no scheduling). Dylan cancelled Tailwind and chose on 17 Dec to use the remaining credits up
+    (6 slots a day, shorter spacing, AI-generated pins from the guides), so low credits until the period ends ~11 Jan 2027
+    are expected, not a fault: don't change those timeslots or unschedule those pins.
+10b. Every run, check the queued pins made outside this playbook: any queued pin whose page has affiliate links must start
+    "Ad – ". Add the prefix with update_post (free, keeps its slot). Never edit published pins.
 11. Pin volume (reset 30 Oct – read growth-plan Engine 1): fill only the OPEN slots in the next 4 days (1 slot a day
     at present, so Tue run ≤4 pins, Fri run ≤3). Make every pin FRESH in a v3 style (step 13) –
     do NOT schedule the old Tailwind drafts: they are all the same photo2 template, and Dylan asked on 3 Nov 2026 for
