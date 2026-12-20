@@ -94,3 +94,10 @@ Status: [ ] not started · [b] brief written · [x] published. Volumes not verif
 ## SEO run 9 Dec (cloud; Search Console not read)
 - [x] can't get a guarantor / no guarantor renting uk (PUBLISHED 10 Dec 2026, /guides/no-guarantor-renting-england.html) (brief no-guarantor-renting-england.md) – 3 MSE threads in 2 weeks; SERP Shelter (good, June 2026), Advicenow, Citizens Advice (2020, pre-cap), student/agent/bank blogs; few reflect the 1 May 2026 one-month rent-in-advance cap. Angle: post-May options in order.
 - [x] small bedroom storage ideas uk / wardrobe storage ideas for small bedroom (no drilling) → /guides/small-bedroom-storage-no-drill-uk.html (published 15 Dec 2026, growth review 13 Dec, register #125)
+
+## Sunday growth + SEO run 20 Dec (cloud; Search Console not read)
+- [b] should landlord pay for dehumidifier (brief landlord-pay-for-dehumidifier-england.md) – SERP: blogspot copies, old MSE threads, Meaco blog. Best gap so far; £100+ purchase.
+- [b] can i ask landlord to remove / replace furniture (brief replace-landlord-furniture-furnished-flat-england.md) – SERP: Irish Times, old forum threads, Shelter near-misses.
+- [b] hotel style bedroom rented flat (brief hotel-style-bedroom-rented-flat-uk.md) – Pinterest-led; publishers own the Google results.
+- Skipped 20 Dec: "dehumidifier or heated airer" as a page (Ideal Home, Currys, Which? ×5 own it), "washing machine broken landlord responsibility" (Shelter, Citizens Advice, NRLA own it).
+- Dehumidifier guide title now leads with the query seen in Search Console in Nov ("dehumidifier for 1 / 2 bed flat", pos 79–86): compare once Search Console can be read.

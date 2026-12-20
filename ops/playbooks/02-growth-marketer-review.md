@@ -73,6 +73,13 @@ items (e.g. #7 welcome emails, #9 community answers) done and ticked.
    added. Add a register row for any new commitment that has a date.
 10. Commit and push. No message to Dylan (the CEO report carries it).
 
+## Money plan and SEO (added 20 Dec 2026)
+- After step 8, run playbook 04 (on-site steps) in this same run and write seo-YYYY-MM-DD.md.
+- EPV table: estimate per Amazon click = conversion × basket × rate from the forecast workbook's base case (5% × £35 × 3% = 5.25p);
+  Awin 2% × £110 × 3.5% = 7.7p. Multiply by click events, divide by visits, label "estimate". Use data from 17 Nov 2026 on:
+  click events weren't tracked before then. Leave out ui.awin.com (our own dashboard) and spam referrers when judging channels.
+- Then: top 5 pages + one improvement each, no-click pages, the monthly partner (#132), the gate line (#134).
+
 ## Instagram (added 30 Oct 2026)
 - Record weekly: followers, posts published, Instagram visits in GoatCounter (utm_source=instagram, l.instagram.com referrer), and which post's guide got the most Instagram visits. Recommend next week's 3 Instagram topics (Mon/Wed/Fri) in the plan – favour what drove visits and anything seasonal.
 - Site also links to Instagram/Pinterest from every footer and a follow line under each guide (utm_source=site) – note if site→Instagram clicks appear.

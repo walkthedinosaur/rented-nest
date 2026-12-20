@@ -1,5 +1,5 @@
 # Playbook: SEO Specialist weekly run
-Trigger: every Wednesday ~10:30 UK.
+Trigger: inside the Sunday Growth run (since 14 Dec 2026; was Wednesday). "Next Wednesday" below means next Sunday.
 Inputs: Google Search Console (built-in browser: search.google.com/search-console, property therentednest.co.uk),
 ops/seo/target-queries.md, content/guides/, GoatCounter top pages (https://therentednest.goatcounter.com, public).
 

@@ -2,6 +2,9 @@
 Board doc: https://claude.ai/code/artifact/90711058-0ed7-4f5e-ae04-849400527272
 Every scheduled agent reads this and works its part. The CEO report tracks each engine weekly.
 
+> **20 Dec 2026:** the Christmas sprint is over. Dylan's 14 and 16 Dec decisions (playbook 00) come first where this plan differs:
+> no ads, pins and links to the Amazon-click guides, Pinterest by free RSS from 12 Jan 2027, SEO inside the Sunday run.
+
 ## CHRISTMAS SPRINT – 9 Nov to 20 Dec 2026 (board meeting 8 Nov, ops/reports/board-2026-11-08.md)
 Reach is the bottleneck, and the money window is Black Friday (27 Nov) + Christmas. Until 20 Dec every channel leads
 with the pages that already earn clicks: Secret Santa house share, Christmas gifts for renters, gifts under £20,
