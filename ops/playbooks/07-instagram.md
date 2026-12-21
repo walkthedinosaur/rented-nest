@@ -102,6 +102,18 @@ Setup (done 29 Nov): Facebook Page "The Rented Nest" (id 61597237133331) created
 Seen 8 Dec 2026: the Link sticker now lands around 40% down the story (over the photo, above "Tap the link below ↓"), not in the reserved band, so the dashed "place link sticker here" placeholder stays visible and the arrow points away from it. Next content run: change the --story template in tools/make_ig.py so the clear band sits where the sticker lands (or drop the placeholder and arrow), then re-render pending story.png files.
 Reels (next to prove): Business Suite → Create reel accepts video. Try the same relay plus click-patch with reel.mp4. If it works, use it for Reels and a full-size carousel, and drop the low-res screenshot route.
 
+## GitHub Action (approved by Dylan 21 Dec 2026) – posts without a Claude run
+- `.github/workflows/instagram.yml` runs daily at 17:17 UTC, with a retry at 19:47 UTC (GitHub can start late). It runs
+  `ig_publish.py --auto`, which follows the weekday rules below, then `tools/ig_save.sh` commits posts.json and an ops-daily line.
+- It does nothing until Dylan adds the repository secret **IG_TOKEN**. Agents never handle that token.
+- Test: Actions → Instagram publisher → Run workflow → "check" (tests the token, posts nothing). A failed run shows red in Actions.
+- Content still comes from the content and questions runs: slides, caption.txt, story.png and reel.mp4 must be built and pushed first.
+- Preview what is due: `python3 tools/ig_publish.py --auto --dry-run`. To hold a post back, set "skipped" with a reason in posts.json.
+- Off switch: Actions → Instagram publisher → "…" → Disable workflow.
+- The Claude task "Instagram publisher (cloud)" stays on until the first Action post has worked, then Dylan has it switched off.
+  The one-post-a-day guard covers the overlap unless both start at the same moment.
+- Public repo: never add push or pull_request triggers to this workflow.
+
 ## Cloud publishing via the Instagram Graph API (live 29 Nov 2026) – the PRIMARY route
 - `tools/ig_publish.py` publishes full-size carousels and Reels from the cloud; no Mac or browser is needed. The token (system user RentedNestPublisher, never expires) is held ONLY in the cloud scheduled task's prompt as IG_TOKEN. Never commit it, log it or put it in a report.
 - Schedule (cloud task "Instagram publisher"): Mon + Fri = next due carousel (`--next`); Wed = a Reel of the most recent carousel with a reel.mp4 (`<slug> --reel`; build it with tools/make_reel.py if missing); Thu + Sun (from 17 Dec 2026) = the renter-question carousel whose day is today. Every carousel day posts the entry whose "day" is today first, then the oldest missed one. Max 1 feed post a day. The Mac Story-links task also runs Thu + Sun.

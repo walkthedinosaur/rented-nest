@@ -6,7 +6,7 @@ item removes. Do the top item end-to-end each week (build, prove, document); re-
 | Rank | Item | What it removes | Status |
 |---|---|---|---|
 | 1 | **Repo push access for this task** (#122) | Every automation run needs someone else to push its work | Dylan, one chat on claude.ai. Refused again 21 Dec |
-| 2 | Instagram publishing without a Claude run: a free GitHub Action that runs ig_publish.py | The cause of the missed slots on 4, 7, 11 and 18 Dec (usage limit), and about 7 Claude runs a week | PROPOSED, not built. Needs Dylan's yes, because he would have to store the Instagram token as a GitHub repository secret |
+| 2 | Instagram publishing without a Claude run: a free GitHub Action that runs ig_publish.py | The cause of the missed slots on 4, 7, 11 and 18 Dec (usage limit), and about 7 Claude runs a week | BUILT 21 Dec (#137), approved by Dylan. Waiting for him to add the IG_TOKEN secret; then prove one real post and switch the Claude publisher off |
 | 3 | This task and the Story task are tied to Dylan's computer | Late runs; the Story task keeps switching itself off when the Mac is asleep | Only the Amazon read and the Story stickers need it. Moving the rest is a task change = Dylan's call |
 | 4 | Amazon numbers need a browser, and can't be split by site | Mac dependency for the focus metric | No API route for new accounts, as far as we know. Split by tracking ID shows "Other" until volumes rise (21 Dec) |
 | 5 | Other DYLAN rows (#12 Kit form, #34 Bing, #68 indexing) | Small one-off asks | Low value; leave in the CEO list |

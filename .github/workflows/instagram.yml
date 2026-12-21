@@ -1,0 +1,60 @@
+# Publishes the due Instagram post from ops/instagram/posts.json. No Claude run needed.
+# Rules and off switch: ops/playbooks/07-instagram.md, "GitHub Action".
+# Needs the repository secret IG_TOKEN (added by the owner). Without it, every run stops without posting.
+# Never add push or pull_request triggers here: this repo is public.
+name: Instagram publisher
+
+on:
+  schedule:
+    - cron: "17 17 * * *"   # main run (UTC)
+    - cron: "47 19 * * *"   # retry; ig_publish.py refuses a second post on the same day
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check = test the token, posts nothing. publish = post what is due today."
+        type: choice
+        options: [check, publish]
+        default: check
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      MODE: ${{ inputs.mode || 'publish' }}
+    steps:
+      - name: Is the token there?
+        id: token
+        run: |
+          if [ -n "$IG_TOKEN" ]; then
+            echo "ready=yes" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::IG_TOKEN is not set, so nothing was posted."
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.token.outputs.ready == 'yes'
+        with:
+          ref: main
+
+      - name: Test the token
+        if: steps.token.outputs.ready == 'yes'
+        run: python3 tools/ig_publish.py --check
+
+      - name: Publish what is due
+        if: steps.token.outputs.ready == 'yes' && env.MODE == 'publish'
+        run: |
+          set -o pipefail
+          python3 tools/ig_publish.py --auto | tee "$RUNNER_TEMP/out.txt"
+
+      - name: Save the result
+        if: always() && steps.token.outputs.ready == 'yes' && env.MODE == 'publish'
+        run: bash tools/ig_save.sh "$RUNNER_TEMP/out.txt"

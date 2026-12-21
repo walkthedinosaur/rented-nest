@@ -6,6 +6,8 @@ Usage:
   IG_TOKEN=... python3 tools/ig_publish.py --next            # publish the next due, unposted entry as a carousel
   IG_TOKEN=... python3 tools/ig_publish.py <slug>            # publish that entry as a carousel
   IG_TOKEN=... python3 tools/ig_publish.py <slug> --reel     # publish its reel.mp4 as a Reel (shares to feed)
+  IG_TOKEN=... python3 tools/ig_publish.py --auto            # pick what is due today by the weekday rules, then publish it
+  python3 tools/ig_publish.py --auto --dry-run               # show what --auto would do; no token, posts nothing
   IG_TOKEN=... python3 tools/ig_publish.py --check           # token/account/quota check, posts nothing
   python3 tools/ig_publish.py --selftest                     # offline test of the guards below (no token)
 Guards (added 9 Dec 2026, automation engineer) – they run before every publish, whatever the prompt says:
@@ -138,6 +140,35 @@ def publish_reel(p):
     return permalink(mid)
 
 
+def choose(items, day):
+    """What is due on this date: (entry, is_reel) or (None, False).
+
+    Mon/Fri: today's entry, else the oldest missed one. Thu/Sun: today's entry only (renter questions).
+    Wed: a Reel of the newest carousel (last 14 days) without one, else a carousel as on Mon/Fri.
+    Tue/Sat: only an entry missed yesterday. Entries past "expires" are never chosen."""
+    day_of = lambda p: p.get("day", p["week"])
+    t, wd = day.isoformat(), day.weekday()
+    wait = sorted((p for p in items if not p.get("posted") and not p.get("skipped") and p.get("expires", t) >= t), key=day_of)
+    if wd == 2:
+        since = (day - dt.timedelta(days=14)).isoformat()
+        done = [p for p in items if isinstance(p.get("posted"), str) and since <= p["posted"] <= t
+                and p.get("expires", t) >= t and (SOCIAL / p["week"] / p["slug"] / "reel.mp4").exists()]
+        newest = max(done, key=lambda p: p["posted"], default=None)
+        # only the newest one: if its Reel is out, don't go back to older posts
+        if newest and not newest.get("reel_posted"):
+            return newest, True
+    for p in wait:
+        if day_of(p) == t:
+            return p, False
+    if wd in (0, 2, 4):
+        old = [p for p in wait if day_of(p) < t]
+    elif wd in (1, 5):
+        old = [p for p in wait if day_of(p) == (day - dt.timedelta(days=1)).isoformat()]
+    else:
+        old = []
+    return (old[0], False) if old else (None, False)
+
+
 def requeue(d, items):
     """After a publish, give any missed entry its next free slot. A problem here must never look like a failed publish."""
     try:
@@ -182,7 +213,29 @@ def selftest():
     assert stop and q["reel_posted"] == "2026-12-09" and q["reel_url"] == "R"
     # 6 empty caption never matches
     assert find_live({"caption": ""}, fake["media"], True) is None
-    print("selftest OK (6 cases)")
+    # 7 --auto weekday rules
+    global SOCIAL
+    import tempfile
+    D = dt.date.fromisoformat
+    with tempfile.TemporaryDirectory() as tmp:
+        SOCIAL = Path(tmp)
+        def e(slug, day, **k):
+            (SOCIAL / day / slug).mkdir(parents=True, exist_ok=True); (SOCIAL / day / slug / "reel.mp4").touch()
+            return {"slug": slug, "week": day, "day": day, **k}
+        pick = lambda items, day: (lambda r: (r[0] and r[0]["slug"], r[1]))(choose(items, D(day)))
+        mon, old = e("mon", "2026-12-21"), e("old", "2026-12-17")
+        assert pick([old, mon], "2026-12-21") == ("mon", False)      # today's entry beats a missed one
+        assert pick([old], "2026-12-21") == ("old", False)           # Mon with nothing of its own: oldest missed
+        assert pick([old], "2026-12-24") == (None, False)            # Thu/Sun never use a missed one
+        assert pick([mon], "2026-12-22") == ("mon", False)           # Tue: Monday was missed
+        assert pick([old], "2026-12-22") == (None, False)            # Tue: Monday was not
+        assert pick([dict(mon, posted="2026-12-21")], "2026-12-22") == (None, False)
+        a1, b1 = e("a", "2026-12-19", posted="2026-12-19"), e("b", "2026-12-20", posted="2026-12-20")
+        assert pick([a1, b1], "2026-12-23") == ("b", True)           # Wed: Reel of the newest carousel
+        assert pick([a1, dict(b1, reel_posted="2026-12-23")], "2026-12-23") == (None, False)  # second run: no second Reel
+        assert pick([e("x", "2026-12-18", expires="2026-12-20")], "2026-12-21") == (None, False)
+        assert pick([dict(mon, skipped="no")], "2026-12-21") == (None, False)
+    print("selftest OK (7 groups)")
 
 
 def main():
@@ -195,7 +248,15 @@ def main():
         return
     d, items = load()
     today = dt.date.today().isoformat()
-    if "--next" in a:
+    reel = "--reel" in a
+    if "--auto" in a:
+        p, reel = choose(items, dt.date.today())
+        if not p:
+            print("nothing due today"); return
+        print("due today:", p["slug"], "(Reel)" if reel else "(carousel)")
+        if "--dry-run" in a:
+            return
+    elif "--next" in a:
         due = [p for p in items if not p.get("posted") and not p.get("skipped") and p.get("day", p["week"]) <= today]
         due.sort(key=lambda p: p.get("day", p["week"]))
         if not due:
@@ -204,7 +265,6 @@ def main():
     else:
         slug = next(x for x in a if not x.startswith("--"))
         p = next(x for x in items if x["slug"] == slug)
-    reel = "--reel" in a
     stop, msg = guard(p, reel, "--force" in a, today)
     if stop:
         POSTS.write_text(json.dumps(d, indent=2, ensure_ascii=False))
