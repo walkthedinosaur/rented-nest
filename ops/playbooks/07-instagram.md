@@ -72,7 +72,10 @@ latest growth review; nothing out of season. Updated every Friday run in step 5a
   experience the brand doesn't have) but post only after Dylan says yes to each one – posting is public. Max ~5 a day.
   30 Oct: posted 1 approved comment on @emmajanepalin's secondhand-shopping reel (p/DfAkb1FIICQ).
 
-## Agent posting method (proven 29 Nov 2026)
+## Agent posting method (proven 29 Nov 2026) – RETIRED 21 Dec 2026
+**Don't use this for feed posts.** The cloud Graph API route below is the only one: 7 of 7 API publishes worked between 30 Nov and
+20 Dec, and the misses on 4, 7, 11 and 18 Dec were Claude usage limits, which stop browser runs too (17 Dec: cause not found). If a feed post was missed, leave it: the
+publisher's catch-up or the queue re-plan picks it up. This applies to the Story task as well. Kept for reference only.
 Standing permission from Dylan – post posts.json entries Mon/Wed/Fri, max 1 feed post a day, from @therentednestonline only.
 1. Claude in Chrome. Check the profile shows therentednestonline (never dylanwhite9058). Never enter passwords – if logged out, stop and tell Dylan.
 2. Open Create → Post. Keep that tab; open a second tab for slides.
@@ -105,8 +108,13 @@ Reels (next to prove): Business Suite → Create reel accepts video. Try the sam
 - Catch-up (Dylan, 8 Dec 2026): the same task also runs Tue + Sat at 18:40. It posts only if the Mon/Fri carousel was missed the day before (no posts.json entry posted yesterday, no publish line in ops-daily) and nothing went to the feed that day; otherwise it stops with no log line.
 - The API never cross-posts to Facebook, so Dylan's personal profile is safe by design.
 - The Mac task "Instagram Story links" runs 15 min later and only adds the Story with a link sticker through Business Suite (the API can't do stickers). If the Mac is off, only the Story is missed.
-- If the API returns an auth error, the token was revoked: tell Dylan in one line, and fall back to the browser method above if the Mac is on.
-- The browser carousel method above is now the fallback only.
+- If the API returns an auth error, the token was revoked: tell Dylan in one line and stop.
+- The browser carousel method above is retired (21 Dec 2026). There is no browser fallback for feed posts.
+- Missed posts (21 Dec 2026): after every publish `ig_publish.py` runs `tools/ig_queue.py`, which moves each missed entry to its next
+  free slot (renter questions Thu/Sun, the rest Mon/Fri; 1 a day; 14 days between posts for one guide). Commit the posts.json change
+  with the publish. Before this, a missed post was stranded once every Mon/Fri was filled.
+  `python3 tools/ig_queue.py` shows the next 14 days, with gaps, missing files and missed posts; add `--fix` to re-plan by hand.
+- Seasonal entries: add `"expires": "YYYY-MM-DD"` (last day the post makes sense) in posts.json, so a missed one is reported, not posted late.
 - Chrome browser (Dylan, 9 Dec 2026): if several Chrome browsers are connected and none is selected, select the macOS
   one (select_browser); never the Windows one; no macOS browser or more than one → stop and say so. Rule in 00.
 - Safety guards (9 Dec 2026): before every publish, `ig_publish.py` reads the account's last 15 posts. (1) If this entry

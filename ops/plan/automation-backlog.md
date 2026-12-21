@@ -5,16 +5,21 @@ item removes. Do the top item end-to-end each week (build, prove, document); re-
 
 | Rank | Item | What it removes | Status |
 |---|---|---|---|
-| – | ~~Chrome browser choice for unattended runs~~ | | DONE 9 Dec – Dylan: always the Mac Chrome; rule in 00 + 07 (#120) |
-| 1 | **Repo push access for this task** (#122) | Every automation-engineer run is lost until fixed | Dylan, one chat on claude.ai |
-| 2 | Instagram publisher misses slots on "usage limit reached" (Fri 4 + Mon 7 Dec) and catch-ups are manual | Missed posts; risk of double posts during catch-up | PART DONE 9 Dec – duplicate + 1-a-day guards in ig_publish.py (#121), so any catch-up is safe. Still open: an automatic same-day retry. Needs a task change (extra catch-up slot) = Dylan's call; raise only if another slot is missed |
-| 3 | Feed carousels fully on the Graph API; retire the browser fallback | Mac dependency for feed posts | WAITING – review Tue 15 Dec (cloud runs 30 Nov – 14 Dec). So far: 30 Nov OK, 2 Dec Reel OK, 4 + 7 Dec failed on usage limit (not API faults) |
-| 4 | This weekly task is tied to Dylan's computer (bound device) – the Tue 8 Dec 19:10 run only started Wed 09:33 | Late affiliate numbers | Only the Amazon read needs the computer, and it is blocked anyway (#120). Moving it to the cloud = task change, Dylan's call – propose in the CEO list only if it slips again |
-| 5 | Story link stickers still need the Mac (Business Suite in Chrome) | Missed Stories when the Mac is off | NO API ROUTE – the Graph API can't add link stickers |
-| 6 | Amazon Associates numbers need a browser | Mac dependency for the focus metric | NO API for new accounts (PA-API needs qualifying sales); Amazon is blocked in the built-in browser. Fallback: forwarded Associates emails (none in the last 14 days) |
-| 7 | Other DYLAN rows (#34 Bing sign-in, #53 Pin Spacing, #68 indexing requests) | Small one-off asks | Low value; leave in the CEO list |
-| – | ~~Awin numbers via the API~~ | | DONE – token in both prompts; 9 Dec read OK from the cloud with no browser. Renewal #113 (by 22 Feb 2027) |
+| 1 | **Repo push access for this task** (#122) | Every automation run needs someone else to push its work | Dylan, one chat on claude.ai. Refused again 21 Dec |
+| 2 | Instagram publishing without a Claude run: a free GitHub Action that runs ig_publish.py | The cause of the missed slots on 4, 7, 11 and 18 Dec (usage limit), and about 7 Claude runs a week | PROPOSED, not built. Needs Dylan's yes, because he would have to store the Instagram token as a GitHub repository secret |
+| 3 | This task and the Story task are tied to Dylan's computer | Late runs; the Story task keeps switching itself off when the Mac is asleep | Only the Amazon read and the Story stickers need it. Moving the rest is a task change = Dylan's call |
+| 4 | Amazon numbers need a browser, and can't be split by site | Mac dependency for the focus metric | No API route for new accounts, as far as we know. Split by tracking ID shows "Other" until volumes rise (21 Dec) |
+| 5 | Other DYLAN rows (#12 Kit form, #34 Bing, #68 indexing) | Small one-off asks | Low value; leave in the CEO list |
+| – | ~~Feed carousels fully on the Graph API; browser fallback retired~~ | | DONE 21 Dec (#136) – 7 of 7 API publishes OK |
+| – | ~~Missed posts stranded in the queue~~ | | DONE 21 Dec (#136) – tools/ig_queue.py |
+| – | ~~Story link stickers via the API~~ | | NO ROUTE – the Graph API can't add link stickers |
+| – | ~~Chrome browser choice for unattended runs~~ | | DONE 9 Dec (#120) |
+| – | ~~Awin numbers via the API~~ | | DONE. Token renewal #113 (by 22 Feb 2027) |
 | – | ~~Old Instagram reminder task~~ | | DONE 2 Dec (#110) |
+
+## Scheduled-task check – 21 Dec 2026 (list_triggers, all pages)
+All Rented Nest tasks that should be on are enabled and none is suspended, so nothing was re-enabled. "Instagram Story links (Mac)" was off
+this morning and is on again (changed 10:58 UTC, ran 10:59). Last run failed on the usage limit: content production (Fri 18 Dec); next run Tue 22 Dec.
 
 ## Scheduled-task check – 1 Dec 2026 (list_triggers)
 All Rented Nest tasks enabled, none suspended (no re-enable needed): Daily operator, CEO (cloud), Growth (cloud – last run
@@ -35,3 +40,5 @@ moved to the cloud this run: every move is a task change that needs Dylan's yes 
 - 9 Dec 2026: Awin read from the cloud with the prompt token – first fully unattended Awin read (no browser). Amazon not
   read: two Chrome browsers connected (#120). Built ig_publish.py guards (#121): selftest 6/6, live 401 path checked.
 - 9 Dec 2026 (later): Dylan chose the Mac Chrome (#120); Amazon read OK – first order (1 item, £5.82, Dec). Push still refused (#122).
+- 21 Dec 2026: retired the browser fallback for feed posts and built tools/ig_queue.py (#136). Trigger: the Thu 17 Dec renter question had
+  been missed and the publisher's rules would not have reached it until Fri 15 Jan. Awin read OK; Amazon read OK (2 orders, none shipped).

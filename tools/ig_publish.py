@@ -16,7 +16,7 @@ Guards (added 9 Dec 2026, automation engineer) – they run before every publish
      posted today"). Exit code 0 in both cases, so a catch-up run is always safe to repeat.
   --force skips guard 2 only (never guard 1). Use it only when Dylan asks for a second post that day.
 Media must already be live on https://therentednest.co.uk/social/<week>/<slug>/ (build + push first).
-Updates posts.json (posted, url / reel_posted, reel_url). Commit + push afterwards.
+Updates posts.json (posted, url / reel_posted, reel_url), then moves missed entries to their next free slot (ig_queue.py). Commit + push afterwards.
 API limits: no link stickers, no Facebook cross-post (good – never share to Dylan's personal FB).
 """
 import datetime as dt, json, os, sys, time, urllib.parse, urllib.request
@@ -138,6 +138,18 @@ def publish_reel(p):
     return permalink(mid)
 
 
+def requeue(d, items):
+    """After a publish, give any missed entry its next free slot. A problem here must never look like a failed publish."""
+    try:
+        import ig_queue
+        moves = ig_queue.replan(items, dt.date.today())
+        POSTS.write_text(json.dumps(d, indent=2, ensure_ascii=False))
+        for m in moves:
+            print("queue:", m)
+    except Exception as e:
+        print(f"queue: not re-planned ({e}) - run python3 tools/ig_queue.py")
+
+
 def selftest():
     """Offline test of the guards with a fake API – no token, posts nothing."""
     global call, caption
@@ -203,6 +215,7 @@ def main():
         url = publish_carousel(p); p["posted"] = today; p["url"] = url
     POSTS.write_text(json.dumps(d, indent=2, ensure_ascii=False))
     print("published", p["slug"], url)
+    requeue(d, items)
 
 
 if __name__ == "__main__":
