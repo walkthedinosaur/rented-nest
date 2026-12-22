@@ -1,29 +1,28 @@
-# Instagram comment drafts – 2026-12-11 (Fri)
+# Instagram comment drafts – 2026-12-22 (Tue)
 
-Drafted by the Social agent. Dylan approved all 5 ("post them all"); all 5 POSTED 11 Dec via the built-in browser and logged in comments-log.md.
-Window: posts from 8–11 Dec. Two usable posts from the five core accounts, so 3 more came from other followed accounts.
+Drafted by the Social agent. Awaiting Dylan's approval – nothing posted yet.
+Window: posts from 19–22 Dec. Only one usable post from the five core accounts, so 4 came from other followed accounts:
+- @stephkaluza: profile shows "Sorry, this page isn't available" (handle changed, deactivated or restricted) – worth Dylan checking.
+- @emmajanepalin: no posts in the window (latest are personal birthday/memorial posts, 15 and 17 Dec).
+- @georgiewebart: no posts since 14 Dec (on a break until 3 Jan).
+- @londonrentersunion: recent posts are eviction/repairs campaigns – skipped as political-campaign.
 
-1. **@charlottejacklin** · https://www.instagram.com/charlottejacklin/p/DgxG9Xljb_7/
-   Post: Her hosting tips after eight years in the house – send your own invite, hosting is a muscle, and there's always one room with everything shoved in it (10 Dec).
-   Draft: "Sending your own invite is such a good nudge – and the honesty about the one room with everything shoved in it makes hosting feel so much less daunting ✨"
+1. **@charlottejacklin** · https://www.instagram.com/charlottejacklin/reel/DhLiX66tLVZ/
+   Post: Her "hot chocolate snob" technique – microwave-melted marshmallow piped on top and blow-torched (20 Dec).
+   Draft: "Piped and torched marshmallow is next-level hot chocolate – the cosiest way to make a night in feel special this week ☕"
 
-2. **@georgiewebart** · https://www.instagram.com/georgiewebart/reel/Dgs2AVzIbmR/
-   Post: New painting "After the Party" (cowboy boots, disco ball, dog) about being a secret homebody – prints now available (8 Dec).
-   Draft: "Secret homebodies unite! That coming-home-after-the-party feeling is captured perfectly – such a cosy piece for a living room 🪩"
+2. **@apartmenttherapy** · https://www.instagram.com/apartmenttherapy/p/DhImkIXjw55/
+   Post: Archive tour of a 200 sq ft San Francisco studio made liveable (even for entertaining) with multipurpose furniture (19 Dec).
+   Draft: "Multipurpose furniture is what turns 200 sq ft from 'too small' into a home with room to entertain – such good inspiration for anyone renting a studio."
 
-3. **@apartmenttherapy** · https://www.instagram.com/apartmenttherapy/reel/Dgxo5C5KJ36/
-   Post: Tour of Angelie's (@casa.angelie) NYC studio, packed with smart storage ideas (10 Dec).
-   Draft: "Smart storage is what makes a studio feel bigger than it is – such good inspiration for anyone renting a small space."
+3. **@ikeauk** · https://www.instagram.com/ikeauk/p/DhPycrhB8cf/
+   Post: "A little organisation before the Christmas chaos" – new FÅGELFJÄLLET bedside table with a cupboard, lamp and flowers on top (22 Dec).
+   Draft: "A bedside table with a closed cupboard is a small-bedroom hero – all the clutter tucked away, with just a lamp and flowers on show 🌸"
 
-4. **@habitatuk** · https://www.instagram.com/habitatuk/p/DguG93hl0xj/
-   Post: The "I just need 5 minutes" moment of the festive season – rust velvet sofa, terracotta quilted bedspread, cream rug (9 Dec).
-   Draft: "The 'I just need 5 minutes' moment is so real in December – rust velvet and terracotta make that corner look like the perfect place for a breather 🧡"
+4. **@dunelmuk** · https://www.instagram.com/dunelmuk/p/DhQCN7HkUyS/
+   Post: "Christmas, by you" – cosy living room with a striped sofa, fairy lights and a Merry Christmas bunting garland (22 Dec).
+   Draft: "Striped sofa, bunting and twinkly lights – such a warm, cosy room. A bunting garland is a lovely renter-friendly touch too, as it only needs a couple of removable hooks ✨"
 
-5. **@dunelmuk** · https://www.instagram.com/dunelmuk/reel/DgxqZ-mRXGW/
-   Post: Simple Christmas DIY hacks – dried orange slice garland, foliage hanging decorations, a rattan basket as a tree base (10 Dec).
-   Draft: "Dried orange garlands and a basket as a tree base are such easy ideas – and lovely for renters, since nothing needs fixing to the walls 🍊"
-
-Skipped: @stephkaluza (profile still "Sorry, this page isn't available" – fourth run in a row; handle has probably changed or the
-account is gone – Dylan to check), @emmajanepalin (newest post is the 7 Dec OCA 2 post, already commented on), @londonrentersunion
-(newest is the 10 Dec Stonebridge security campaign reel – campaign content), @ourcuratedabode (shop event promos; same business as
-@emmajanepalin), @ikeauk (not needed – 5 found).
+5. **@habitatuk** · https://www.instagram.com/habitatuk/reel/DhM47uIBO9b/
+   Post: Reel hiding the favourite glasses and dinnerware away before "Aunt Mavis" and the party chaos (20 Dec).
+   Draft: "Hiding the good glasses before the party starts is peak hosting wisdom 😄 A closed cupboard really is a small home's best friend in December."
