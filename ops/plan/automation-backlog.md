@@ -10,11 +10,11 @@ repeat the reads. (22 Dec 2026: started by hand at 14:02 UTC with its scheduled 
 | Rank | Item | What it removes | Status |
 |---|---|---|---|
 | 1 | Instagram via the GitHub Action: prove one real post, then switch the Claude publisher off (#137) | About 7 Claude runs a week, and the usage-limit misses (4, 7, 11, 18 Dec) | IG_TOKEN added by Dylan 21 Dec, "check" passed. 22 Dec: posting window + 4 evening tries added (#138), because the first scheduled runs started ~6 h late. First real post due Wed 23 Dec (stay-warm-cold-flat Reel). Then Dylan switches off "Instagram publisher (cloud)" |
-| 2 | **Repo push access for this task** (#122) | Every automation run needs someone else to push its work | 22 Dec: see the Log – push result recorded there |
-| 3 | This task and the Story task are tied to Dylan's computer | Late runs; the Story task switches itself off when the Mac sleeps | Only the Amazon read and the Story stickers need it. Moving the rest is a task change = Dylan's call |
-| 4 | Amazon numbers need a browser, and can't be split by site | Mac dependency for the focus metric | No API route for new accounts, as far as we know. Split by tracking ID shows "Other" until volumes rise |
-| 5 | Pinterest RSS feeds connected to boards (#129) | Pinterest posting stops 12 Jan without it | Dylan's (Pinterest settings, his account) – the CEO list on 28 Dec gives him the 4 feed URLs |
-| 6 | Other DYLAN rows (#12 Kit form, #34 Bing, #68 indexing, #135 Ad labels) | Small one-off asks | No agent route (account settings / editing published pins); leave in the CEO list |
+| 2 | This task and the Story task are tied to Dylan's computer | Late runs; the Story task switches itself off when the Mac sleeps | Only the Amazon read and the Story stickers need it. Moving the rest is a task change = Dylan's call |
+| 3 | Amazon numbers need a browser, and can't be split by site | Mac dependency for the focus metric | No API route for new accounts, as far as we know. Split by tracking ID shows "Other" until volumes rise |
+| 4 | Pinterest RSS feeds connected to boards (#129) | Pinterest posting stops 12 Jan without it | Dylan's (Pinterest settings, his account) – the CEO list on 28 Dec gives him the 4 feed URLs |
+| 5 | Other DYLAN rows (#12 Kit form, #34 Bing, #68 indexing, #135 Ad labels) | Small one-off asks | No agent route (account settings / editing published pins); leave in the CEO list |
+| – | ~~Repo push access for this task (#122)~~ | | DONE 22 Dec – pushed directly (0217b3a) |
 | – | ~~Duplicate run when this task is started by hand~~ | | DONE 22 Dec – "Already ran today?" rule above |
 | – | ~~Feed carousels fully on the Graph API; browser fallback retired~~ | | DONE 21 Dec (#136) – 7 of 7 API publishes OK |
 | – | ~~Missed posts stranded in the queue~~ | | DONE 21 Dec (#136) – tools/ig_queue.py |
