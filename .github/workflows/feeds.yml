@@ -1,0 +1,48 @@
+# Releases the day's Pinterest RSS pin (register #128): rebuilds the site so docs/feeds/*.xml include every pin in
+# tools/rss_pins.json whose release date has arrived, then commits docs/feeds/ only if a feed changed.
+# No secrets needed. Rules: ops/playbooks/03-content-production.md, "Pinterest RSS route".
+# Never add push or pull_request triggers here: this repo is public.
+name: Pinterest RSS feeds
+
+on:
+  schedule:
+    - cron: "41 5 * * *"   # daily, ~05:41 UTC (before Pinterest's daily read)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feeds
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Build and check feeds
+        run: |
+          python3 build.py
+          python3 tools/check_feeds.py
+
+      - name: Commit feed changes only
+        run: |
+          git config user.name "The Rented Nest agents"
+          git config user.email "walkthedinosaur@users.noreply.github.com"
+          if git diff --quiet -- docs/feeds && [ -z "$(git ls-files --others --exclude-standard docs/feeds)" ]; then
+            echo "No new release today."; exit 0
+          fi
+          git add docs/feeds
+          git commit -qm "Pinterest RSS: release $(date -u +%F) (GitHub Action)"
+          git checkout -- . && git clean -fdq docs
+          for i in 1 2 3 4; do
+            git push -q origin HEAD:main && { echo "Released."; exit 0; }
+            sleep $((i * 5))
+            git pull -q --rebase origin main || { git rebase --abort || true; }
+          done
+          echo "::error::Feed release could not be pushed."; exit 1

@@ -88,6 +88,25 @@ Output: new pins queued to ~6 days ahead, up to 2 new pages live, owned register
     contact sheet of the batch next to the previous run's pins: text fits, nothing overlaps, and the batch looks
     clearly different from last time. Fix and re-render failures.
 
+## E2. Pinterest RSS route (added 22 Dec 2026, register #128 – replaces Tailwind scheduling from Tue 12 Jan 2027)
+- Pins for the free route live in tools/rss_pins.json: same fields as pins.json (v3 layout/palette/font, keyword, photo,
+  headline, sub, guide with #anchor, board, title ≤100, description ≤500 starting "Ad – " when the page has affiliate
+  links, alt) plus `release` (YYYY-MM-DD, UK date) and `guid` (`trn-pin-<slug>`, permanent – never change it after release).
+- build.py writes one RSS 2.0 feed per board to docs/feeds/pins-<feed>.xml (FEEDS in build.py: warm-dry, condensation-damp,
+  small-living-room, small-bedroom-storage). Only pins whose release date has arrived are in a feed, so an empty or
+  future-dated feed publishes nothing. Links carry utm_source=pinterest&utm_medium=rss&utm_campaign=<slug>.
+- Rules (tools/check_feeds.py enforces them, must print OK before every push): max 1 release a day across all feeds; 7 days
+  between pins to the same page; photo and slug never used by any Tailwind pin, carousel or other RSS pin; PNG rendered in
+  static/pins; links on therentednest.co.uk only. A board not in FEEDS needs a new FEEDS line AND Dylan connecting that feed.
+- Steps for a run that adds RSS pins: add entries → `python3 tools/make_pins.py --file tools/rss_pins.json <slugs>` →
+  check the contact sheet by eye (check_pin_variety.py reads pins.json only) → `python3 build.py` →
+  `python3 tools/check_feeds.py` → commit, push → after deploy `python3 tools/check_feeds.py --live`.
+- Who releases: the GitHub Action .github/workflows/feeds.yml rebuilds daily at ~05:41 UTC and commits docs/feeds/ only when
+  a pin's release date arrives (weekends included). Every agent run's own build also refreshes the feeds. The Tue/Fri content
+  run keeps the RSS queue filled to ~14 days ahead (no credits needed). Connecting the feeds to boards is Dylan's (#129).
+- First release date: Tue 12 Jan 2027. Unverified until then: whether a push made by the Action triggers the GitHub Pages
+  deploy – the first operator run after 12 Jan checks the live feed shows that day's item; if not, release by any agent build.
+
 ## F. Publish and schedule
 15. `python3 build.py`, commit, push.
 16. Wait ~70s, then check every new page and pin PNG returns 200.

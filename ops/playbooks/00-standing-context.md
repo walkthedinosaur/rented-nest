@@ -58,6 +58,8 @@ Read ops/plan/growth-plan-2026q4.md every run – it sets pin volume, board grow
 - **Money:** spend stays £0. No paid ads for this site (break-even is under ~1p per visit). Every pin slot, /links and the home strip
   go to the guides that got Amazon clicks until the Amazon 3-sale requirement is met.
 - **Pinterest:** moves to the free RSS auto-publish route (register #128, #129). Tailwind is cancelled and ends 12 Jan 2027.
+  Feeds (built 22 Dec): https://therentednest.co.uk/feeds/pins-<warm-dry|condensation-damp|small-living-room|small-bedroom-storage>.xml
+  from tools/rss_pins.json; rules in playbook 03 section E2; `python3 tools/check_feeds.py` must pass.
 - **Team:** Daily operator Mon/Wed/Fri. Automation engineer 8th and 22nd. Instagram comment drafts paused. No Wednesday SEO run:
   it is part of the Sunday Growth run. Keep runs focused – Claude usage cost is Dylan's main concern.
 

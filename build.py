@@ -360,7 +360,83 @@ def main():
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f"{urls}\n</urlset>\n"
     )
-    print(f"Built {len(items)} pages ({len(guides)} guides) into {OUT}")
+    n_feed = write_feeds(guides)
+    print(f"Built {len(items)} pages ({len(guides)} guides) into {OUT}; "
+          f"{n_feed} released RSS pins in {len(FEEDS)} feeds")
+
+
+# ---------------------------------------------------------------------------
+# Pinterest RSS route (register #128, growth 20 Dec 2026). Free replacement for Tailwind after 12 Jan 2027.
+# Pins live in tools/rss_pins.json (pins.json format + "release": "YYYY-MM-DD", "guid"). An item appears in its board's
+# feed only once its release date (UK date at build time) has arrived, so a feed can be connected while still empty
+# without publishing a backlog. Pinterest reads RSS 2.0 only. Never change a guid after its release date.
+# Checks: tools/check_feeds.py. Daily rebuild: .github/workflows/feeds.yml.
+FEEDS = {  # feed slug -> Pinterest board name (must match the "board" field of each RSS pin)
+    "warm-dry": "Warm & Dry Flat Ideas UK",
+    "condensation-damp": "Condensation & Damp Fixes UK",
+    "small-living-room": "Small Living Room Ideas",
+    "small-bedroom-storage": "Small Bedroom Storage Ideas",
+}
+RSS_PINS = ROOT / "tools" / "rss_pins.json"
+
+
+def feed_today():
+    """UK calendar date used for releases. FEED_DATE=YYYY-MM-DD overrides it (tests only)."""
+    import datetime
+    import os
+    from zoneinfo import ZoneInfo
+    if os.environ.get("FEED_DATE"):
+        return os.environ["FEED_DATE"]
+    return datetime.datetime.now(ZoneInfo("Europe/London")).date().isoformat()
+
+
+def rss_link(guide_url, slug):
+    path, _, anchor = guide_url.partition("#")
+    q = urllib.parse.urlencode({"utm_source": "pinterest", "utm_medium": "rss", "utm_campaign": slug})
+    return f"{SITE}{path}?{q}" + (f"#{anchor}" if anchor else "")
+
+
+def write_feeds(guides):
+    import datetime
+    from email.utils import format_datetime
+    pins = json.loads(RSS_PINS.read_text()) if RSS_PINS.exists() else []
+    today = feed_today()
+    (OUT / "feeds").mkdir(exist_ok=True)
+    released = 0
+    for fslug, board in FEEDS.items():
+        mine = sorted((p for p in pins if p.get("board") == board and p.get("release", "9999") <= today),
+                      key=lambda p: (p["release"], p["slug"]))
+        items = []
+        for p in mine:
+            d = datetime.datetime.fromisoformat(p["release"] + "T07:00:00+00:00")
+            png = OUT / "pins" / f"{p['slug']}.png"
+            size = png.stat().st_size if png.exists() else 0
+            img = f"{SITE}/pins/{p['slug']}.png"
+            items.append(f"""    <item>
+      <title>{html.escape(p['title'])}</title>
+      <link>{html.escape(rss_link(p['guide'], p['slug']))}</link>
+      <description>{html.escape(p['description'])}</description>
+      <guid isPermaLink="false">{html.escape(p['guid'])}</guid>
+      <pubDate>{format_datetime(d)}</pubDate>
+      <enclosure url="{img}" length="{size}" type="image/png"/>
+      <media:content url="{img}" medium="image" type="image/png"/>
+    </item>""")
+        released += len(items)
+        last = (f"\n    <lastBuildDate>{format_datetime(datetime.datetime.fromisoformat(mine[-1]['release'] + 'T07:00:00+00:00'))}</lastBuildDate>"
+                if mine else "")
+        (OUT / "feeds" / f"pins-{fslug}.xml").write_text(f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Rented Nest – {html.escape(board)}</title>
+    <link>{SITE}/</link>
+    <description>Pins for the Pinterest board {html.escape(board)} from therentednest.co.uk</description>
+    <language>en-gb</language>
+    <atom:link href="{SITE}/feeds/pins-{fslug}.xml" rel="self" type="application/rss+xml"/>{last}
+{chr(10).join(items)}
+  </channel>
+</rss>
+""")
+    return released
 
 
 if __name__ == "__main__":
