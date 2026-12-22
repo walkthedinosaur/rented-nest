@@ -3,19 +3,30 @@
 Owner: weekly automation engineer (Tue evening). Ranked by how much of Dylan's input, or how many missed/broken runs, each
 item removes. Do the top item end-to-end each week (build, prove, document); re-rank every run.
 
+**Already ran today?** If ops/reports/affiliate-check-<today>.md exists and the Log below has an entry dated today, the
+run has been done (e.g. it was started by hand earlier). Stop and reply "Automation engineer: already ran today" – don't
+repeat the reads. (22 Dec 2026: started by hand at 14:02 UTC with its scheduled slot still due at 19:10.)
+
 | Rank | Item | What it removes | Status |
 |---|---|---|---|
-| 1 | **Repo push access for this task** (#122) | Every automation run needs someone else to push its work | Dylan, one chat on claude.ai. Refused again 21 Dec |
-| 2 | Instagram publishing without a Claude run: a free GitHub Action that runs ig_publish.py | The cause of the missed slots on 4, 7, 11 and 18 Dec (usage limit), and about 7 Claude runs a week | BUILT 21 Dec (#137), approved by Dylan. Waiting for him to add the IG_TOKEN secret; then prove one real post and switch the Claude publisher off |
-| 3 | This task and the Story task are tied to Dylan's computer | Late runs; the Story task keeps switching itself off when the Mac is asleep | Only the Amazon read and the Story stickers need it. Moving the rest is a task change = Dylan's call |
-| 4 | Amazon numbers need a browser, and can't be split by site | Mac dependency for the focus metric | No API route for new accounts, as far as we know. Split by tracking ID shows "Other" until volumes rise (21 Dec) |
-| 5 | Other DYLAN rows (#12 Kit form, #34 Bing, #68 indexing) | Small one-off asks | Low value; leave in the CEO list |
+| 1 | Instagram via the GitHub Action: prove one real post, then switch the Claude publisher off (#137) | About 7 Claude runs a week, and the usage-limit misses (4, 7, 11, 18 Dec) | IG_TOKEN added by Dylan 21 Dec, "check" passed. 22 Dec: posting window + 4 evening tries added (#138), because the first scheduled runs started ~6 h late. First real post due Wed 23 Dec (stay-warm-cold-flat Reel). Then Dylan switches off "Instagram publisher (cloud)" |
+| 2 | **Repo push access for this task** (#122) | Every automation run needs someone else to push its work | 22 Dec: see the Log – push result recorded there |
+| 3 | This task and the Story task are tied to Dylan's computer | Late runs; the Story task switches itself off when the Mac sleeps | Only the Amazon read and the Story stickers need it. Moving the rest is a task change = Dylan's call |
+| 4 | Amazon numbers need a browser, and can't be split by site | Mac dependency for the focus metric | No API route for new accounts, as far as we know. Split by tracking ID shows "Other" until volumes rise |
+| 5 | Pinterest RSS feeds connected to boards (#129) | Pinterest posting stops 12 Jan without it | Dylan's (Pinterest settings, his account) – the CEO list on 28 Dec gives him the 4 feed URLs |
+| 6 | Other DYLAN rows (#12 Kit form, #34 Bing, #68 indexing, #135 Ad labels) | Small one-off asks | No agent route (account settings / editing published pins); leave in the CEO list |
+| – | ~~Duplicate run when this task is started by hand~~ | | DONE 22 Dec – "Already ran today?" rule above |
 | – | ~~Feed carousels fully on the Graph API; browser fallback retired~~ | | DONE 21 Dec (#136) – 7 of 7 API publishes OK |
 | – | ~~Missed posts stranded in the queue~~ | | DONE 21 Dec (#136) – tools/ig_queue.py |
 | – | ~~Story link stickers via the API~~ | | NO ROUTE – the Graph API can't add link stickers |
 | – | ~~Chrome browser choice for unattended runs~~ | | DONE 9 Dec (#120) |
 | – | ~~Awin numbers via the API~~ | | DONE. Token renewal #113 (by 22 Feb 2027) |
 | – | ~~Old Instagram reminder task~~ | | DONE 2 Dec (#110) |
+
+## Scheduled-task check – 22 Dec 2026 (list_triggers, enabled=false filter, all pages)
+No Rented Nest task is disabled or suspended, so nothing was re-enabled (the disabled list holds only old Loop & Fader /
+Saddle & Sundry copies and a Friday principles check – not ours). "Automation engineer (weekly)" still runs on the 8th and
+22nd at 19:10 UK and is computer-bound; this hand run will be followed by tonight's slot (see "Already ran today?").
 
 ## Scheduled-task check – 21 Dec 2026 (list_triggers, all pages)
 All Rented Nest tasks that should be on are enabled and none is suspended, so nothing was re-enabled. "Instagram Story links (Mac)" was off
@@ -42,3 +53,9 @@ moved to the cloud this run: every move is a task change that needs Dylan's yes 
 - 9 Dec 2026 (later): Dylan chose the Mac Chrome (#120); Amazon read OK – first order (1 item, £5.82, Dec). Push still refused (#122).
 - 21 Dec 2026: retired the browser fallback for feed posts and built tools/ig_queue.py (#136). Trigger: the Thu 17 Dec renter question had
   been missed and the publisher's rules would not have reached it until Fri 15 Jan. Awin read OK; Amazon read OK (2 orders, none shipped).
+- 22 Dec 2026: Instagram Action hardened (#138). Found: IG_TOKEN is in and the 21 Dec "check" passed, but the two first
+  scheduled runs started ~6 h late (23:36 and 01:53 UTC) – a retry after midnight would post the next day's entry at 2am.
+  Built: `ig_publish.py --window START-END` (posts nothing outside it) and four evening tries (16:17–20:47 UTC, window 16-22).
+  Proof: selftest 8/8; on a repo copy with a post due today, `--window 20-22` at 14:06 → "outside the posting window", exit 0,
+  no API call; `--window 0-24` → went on to the API (no token → stopped there); bad spec → error. Next 3 picks: Wed 23
+  stay-warm-cold-flat Reel, Thu 24 new-tenancy-agreement-sign, Fri 25 heating-broken-christmas. Awin read OK; Amazon read OK (unchanged).

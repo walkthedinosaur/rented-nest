@@ -8,6 +8,7 @@ Usage:
   IG_TOKEN=... python3 tools/ig_publish.py <slug> --reel     # publish its reel.mp4 as a Reel (shares to feed)
   IG_TOKEN=... python3 tools/ig_publish.py --auto            # pick what is due today by the weekday rules, then publish it
   python3 tools/ig_publish.py --auto --dry-run               # show what --auto would do; no token, posts nothing
+  IG_TOKEN=... python3 tools/ig_publish.py --auto --window 16-22   # as --auto, but only between 16:00 and 21:59 UTC
   IG_TOKEN=... python3 tools/ig_publish.py --check           # token/account/quota check, posts nothing
   python3 tools/ig_publish.py --selftest                     # offline test of the guards below (no token)
 Guards (added 9 Dec 2026, automation engineer) – they run before every publish, whatever the prompt says:
@@ -17,6 +18,9 @@ Guards (added 9 Dec 2026, automation engineer) – they run before every publish
   2. One feed post a day: if anything was published to the feed today (UTC), nothing is posted ("already
      posted today"). Exit code 0 in both cases, so a catch-up run is always safe to repeat.
   --force skips guard 2 only (never guard 1). Use it only when Dylan asks for a second post that day.
+  3. Posting window (--window START-END, UTC hours, added 22 Dec 2026): outside it nothing is posted ("outside the
+     posting window"), exit 0. The GitHub Action uses it because scheduled Actions can start hours late (21 Dec: 6 h),
+     and a run after midnight would post the next day's entry in the small hours.
 Media must already be live on https://therentednest.co.uk/social/<week>/<slug>/ (build + push first).
 Updates posts.json (posted, url / reel_posted, reel_url), then moves missed entries to their next free slot (ig_queue.py). Commit + push afterwards.
 API limits: no link stickers, no Facebook cross-post (good – never share to Dylan's personal FB).
@@ -169,6 +173,14 @@ def choose(items, day):
     return (old[0], False) if old else (None, False)
 
 
+def in_window(spec, hour):
+    """'16-22' -> True for 16:00-21:59. Bad spec -> ValueError (better to fail loudly than post at 3am)."""
+    a, b = (int(x) for x in spec.split("-"))
+    if not (0 <= a < b <= 24):
+        raise ValueError(f"bad --window {spec!r}, use START-END like 16-22")
+    return a <= hour < b
+
+
 def requeue(d, items):
     """After a publish, give any missed entry its next free slot. A problem here must never look like a failed publish."""
     try:
@@ -235,7 +247,15 @@ def selftest():
         assert pick([a1, dict(b1, reel_posted="2026-12-23")], "2026-12-23") == (None, False)  # second run: no second Reel
         assert pick([e("x", "2026-12-18", expires="2026-12-20")], "2026-12-21") == (None, False)
         assert pick([dict(mon, skipped="no")], "2026-12-21") == (None, False)
-    print("selftest OK (7 groups)")
+    # 8 posting window
+    assert in_window("16-22", 16) and in_window("16-22", 21)
+    assert not in_window("16-22", 22) and not in_window("16-22", 1) and not in_window("16-22", 15)
+    for bad in ("22-16", "x", "16-25"):
+        try:
+            in_window(bad, 17); raise AssertionError(bad)
+        except ValueError:
+            pass
+    print("selftest OK (8 groups)")
 
 
 def main():
@@ -256,6 +276,11 @@ def main():
         print("due today:", p["slug"], "(Reel)" if reel else "(carousel)")
         if "--dry-run" in a:
             return
+        if "--window" in a:
+            spec = a[a.index("--window") + 1]
+            now = dt.datetime.now(dt.timezone.utc)
+            if not in_window(spec, now.hour):
+                print(f"outside the posting window ({spec} UTC, now {now:%H:%M}) - nothing published"); return
     elif "--next" in a:
         due = [p for p in items if not p.get("posted") and not p.get("skipped") and p.get("day", p["week"]) <= today]
         due.sort(key=lambda p: p.get("day", p["week"]))

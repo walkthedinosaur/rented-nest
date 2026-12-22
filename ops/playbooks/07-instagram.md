@@ -103,9 +103,15 @@ Seen 8 Dec 2026: the Link sticker now lands around 40% down the story (over the 
 Reels (next to prove): Business Suite → Create reel accepts video. Try the same relay plus click-patch with reel.mp4. If it works, use it for Reels and a full-size carousel, and drop the low-res screenshot route.
 
 ## GitHub Action (approved by Dylan 21 Dec 2026) – posts without a Claude run
-- `.github/workflows/instagram.yml` runs daily at 17:17 UTC, with a retry at 19:47 UTC (GitHub can start late). It runs
-  `ig_publish.py --auto`, which follows the weekday rules below, then `tools/ig_save.sh` commits posts.json and an ops-daily line.
-- It does nothing until Dylan adds the repository secret **IG_TOKEN**. Agents never handle that token.
+- `.github/workflows/instagram.yml` tries four times each evening (16:17, 17:47, 19:17, 20:47 UTC). It runs
+  `ig_publish.py --auto --window 16-22`, which follows the weekday rules below and posts nothing outside 16:00–21:59 UTC,
+  then `tools/ig_save.sh` commits posts.json and an ops-daily line. Why four tries and a window (22 Dec 2026): the first
+  scheduled runs on 21 Dec started ~6 hours late (23:36 and 01:53 UTC); a run after midnight would have posted the next
+  day's entry at 2am. A day with no run inside the window is caught up by the normal missed-post rules.
+- IG_TOKEN secret: added by Dylan 21 Dec 2026; the "check" run passed at 12:47 UTC. Agents never handle that token.
+- Reading results without the Actions page: `gh api "repos/walkthedinosaur/rented-nest/actions/runs?per_page=10"` and
+  `.../actions/runs/<id>/jobs` (step "Publish what is due" success/skipped). Log text isn't readable from a cloud run;
+  a real post shows as a "GitHub Action" line in ops-daily.md and a commit by the Action.
 - Test: Actions → Instagram publisher → Run workflow → "check" (tests the token, posts nothing). A failed run shows red in Actions.
 - Content still comes from the content and questions runs: slides, caption.txt, story.png and reel.mp4 must be built and pushed first.
 - Preview what is due: `python3 tools/ig_publish.py --auto --dry-run`. To hold a post back, set "skipped" with a reason in posts.json.
