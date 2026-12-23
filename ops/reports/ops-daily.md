@@ -217,3 +217,4 @@
 - **Growth action (seasonal):** home strip and /links Royal Mail line updated – Wed 23 Dec is the last recommended date (Special Delivery Guaranteed only), no stale 21 Dec 1st Class date; /links now leads with the first-flat essentials checklist (top page and a click earner this week). Date stamp "checked 20 Dec" kept (re-check not possible in the cloud). Home strip removal remains #71 (Tue 29 Dec); switch to January sales / damp / moving season from 26 Dec.
 - **Not done:** no fresh pin (1 credit). Search Console re-checks (#67/#81/#91) still need a browser.
 - **Wednesday SEO task (10:28 UTC):** fired despite the 14 Dec merge into Sunday; stopped after reading 00 + 04 – no Search Console in the cloud, SEO work stays in the Sun 27 Dec Growth run. Register #139 asks Dylan to switch the task off.
+- **Instagram publisher (cloud, Wed 23 Dec 18:40):** Reel of stay-warm-cold-flat published, https://www.instagram.com/reel/DhTS4xgpLN0/. Token check OK.
