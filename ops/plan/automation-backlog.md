@@ -6,6 +6,8 @@ item removes. Do the top item end-to-end each week (build, prove, document); re-
 **Already ran today?** If ops/reports/affiliate-check-<today>.md exists and the Log below has an entry dated today, the
 run has been done (e.g. it was started by hand earlier). Stop and reply "Automation engineer: already ran today" – don't
 repeat the reads. (22 Dec 2026: started by hand at 14:02 UTC with its scheduled slot still due at 19:10.)
+A late firing counts as its scheduled date: the 22 Dec 19:10 slot fired 23 Dec 09:33 UTC and stopped here, because 22 Dec
+was already done.
 
 | Rank | Item | What it removes | Status |
 |---|---|---|---|
@@ -59,3 +61,5 @@ moved to the cloud this run: every move is a task change that needs Dylan's yes 
   Proof: selftest 8/8; on a repo copy with a post due today, `--window 20-22` at 14:06 → "outside the posting window", exit 0,
   no API call; `--window 0-24` → went on to the API (no token → stopped there); bad spec → error. Next 3 picks: Wed 23
   stay-warm-cold-flat Reel, Thu 24 new-tenancy-agreement-sign, Fri 25 heating-broken-christmas. Awin read OK; Amazon read OK (unchanged).
+- 23 Dec 2026: the 22 Dec 19:10 slot fired 14 h late (09:33 UTC 23 Dec) and stopped under "Already ran today?" – no
+  repeat reads. More evidence for rank 2 (computer-bound task runs late).
