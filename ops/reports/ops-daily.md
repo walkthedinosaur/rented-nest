@@ -218,3 +218,6 @@
 - **Not done:** no fresh pin (1 credit). Search Console re-checks (#67/#81/#91) still need a browser.
 - **Wednesday SEO task (10:28 UTC):** fired despite the 14 Dec merge into Sunday; stopped after reading 00 + 04 – no Search Console in the cloud, SEO work stays in the Sun 27 Dec Growth run. Register #139 asks Dylan to switch the task off.
 - **Instagram publisher (cloud, Wed 23 Dec 18:40):** Reel of stay-warm-cold-flat published, https://www.instagram.com/reel/DhTS4xgpLN0/. Token check OK.
+
+## 2026-12-24 (Thu)
+- **Instagram Story links (Mac, Thu 24 Dec ~05:30 UTC, late firing of the Wed 18:55 slot):** catch-up for Wed – Story with link sticker for the stay-warm-cold-flat Reel posted to @therentednestonline only (Facebook Page unticked) via Business Suite, sticker "All 6 ways to stay warm" → guide with utm_campaign=stay-warm-cold-flat. Verified: story ring on instagram.com. Composer offered only the Page and Instagram – no personal Facebook option.
