@@ -221,3 +221,4 @@
 
 ## 2026-12-24 (Thu)
 - **Instagram Story links (Mac, Thu 24 Dec ~05:30 UTC, late firing of the Wed 18:55 slot):** catch-up for Wed – Story with link sticker for the stay-warm-cold-flat Reel posted to @therentednestonline only (Facebook Page unticked) via Business Suite, sticker "All 6 ways to stay warm" → guide with utm_campaign=stay-warm-cold-flat. Verified: story ring on instagram.com. Composer offered only the Page and Instagram – no personal Facebook option.
+- **Instagram publisher (cloud, Thu 24 Dec 18:40):** renter-question carousel new-tenancy-agreement-sign published, https://www.instagram.com/p/DhV32IfFtYE/. Token check OK.
