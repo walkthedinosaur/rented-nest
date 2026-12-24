@@ -1,5 +1,5 @@
 # Brief: How often can my landlord inspect? (England, renter's side)
-Written: 2026-11-19 (SEO run, catch-up for Wed 18 Nov) · For: a Tue/Thu run · Status: UNWRITTEN
+Written: 2026-11-19 (SEO run, catch-up for Wed 18 Nov) · For: a Tue/Thu run · Status: PUBLISHED 24 Dec 2026 (Thu QUESTIONS run) – facts re-checked on Shelter/GOV.UK that day
 Suggested slug: /guides/how-often-landlord-inspect-england.html · Label: Renting rules · ads: optional (a few
 Amazon cards fit: e.g. a document wallet for the inventory, a small storage box – only if natural)
 

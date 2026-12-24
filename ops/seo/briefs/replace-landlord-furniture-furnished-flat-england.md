@@ -1,5 +1,5 @@
 # Brief: Can I replace or remove my landlord's furniture? (furnished flat, England)
-Written: 2026-12-20 (Sunday growth + SEO run) · For: first January content run · Status: UNWRITTEN
+Written: 2026-12-20 (Sunday growth + SEO run) · For: first January content run · Status: PUBLISHED 24 Dec 2026 (Thu QUESTIONS run, early) as /guides/replace-landlord-furniture-furnished-flat-england.html – Shelter/GOV.UK re-read that day; storage liability left out (not verified)
 Suggested slug: /guides/replace-landlord-furniture-furnished-flat.html · Label: Renting rules · ads: yes ("Ad" disclosure)
 
 ## Target query

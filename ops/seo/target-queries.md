@@ -69,7 +69,7 @@ Status: [ ] not started · [b] brief written · [x] published. Volumes not verif
 ## Briefed 19 Nov (catch-up SEO run for 18 Nov)
 - [x] landlord selling house do i have to move out (brief landlord-selling-house-tenant-rights-england.md) – SERP agents/solicitors/landlord press + Shelter
 - [x] landlord wants me to sign a new tenancy agreement (brief landlord-new-tenancy-agreement-england.md) – community 15 Nov Q6 – PUBLISHED 17 Dec 2026
-- [b] how often can a landlord do inspections (brief how-often-landlord-inspect-england.md) – SERP all landlord/agent-side; community 10 Nov Q9 + 15 Nov Q3
+- [x] how often can a landlord do inspections (brief how-often-landlord-inspect-england.md) – SERP all landlord/agent-side; community 10 Nov Q9 + 15 Nov Q3 – PUBLISHED 24 Dec 2026
 - FAQs added (not new pages): "landlord asked me to suggest a fair rent" (rent-rise guide), "old deposit never collected"
   (move-out checklist), "giving notice when buying a house" + "students in a shared house giving notice" (give-notice guide)
 
@@ -97,7 +97,7 @@ Status: [ ] not started · [b] brief written · [x] published. Volumes not verif
 
 ## Sunday growth + SEO run 20 Dec (cloud; Search Console not read)
 - [b] should landlord pay for dehumidifier (brief landlord-pay-for-dehumidifier-england.md) – SERP: blogspot copies, old MSE threads, Meaco blog. Best gap so far; £100+ purchase.
-- [b] can i ask landlord to remove / replace furniture (brief replace-landlord-furniture-furnished-flat-england.md) – SERP: Irish Times, old forum threads, Shelter near-misses.
+- [x] can i ask landlord to remove / replace furniture (brief replace-landlord-furniture-furnished-flat-england.md) – SERP: Irish Times, old forum threads, Shelter near-misses. – PUBLISHED 24 Dec 2026
 - [b] hotel style bedroom rented flat (brief hotel-style-bedroom-rented-flat-uk.md) – Pinterest-led; publishers own the Google results.
 - Skipped 20 Dec: "dehumidifier or heated airer" as a page (Ideal Home, Currys, Which? ×5 own it), "washing machine broken landlord responsibility" (Shelter, Citizens Advice, NRLA own it).
 - Dehumidifier guide title now leads with the query seen in Search Console in Nov ("dehumidifier for 1 / 2 bed flat", pos 79–86): compare once Search Console can be read.
