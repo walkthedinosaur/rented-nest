@@ -1,6 +1,6 @@
 # Instagram comment drafts – 2026-12-25 (Fri)
 
-Drafted by the Social agent. Awaiting Dylan's approval – nothing posted yet.
+Drafted by the Social agent. Dylan approved all 5 ("All"); all 5 POSTED 25 Dec via the built-in browser and logged in comments-log.md.
 Window: posts from 22–25 Dec. Only one usable post from the five core accounts, so 4 came from other followed accounts:
 - @stephkaluza: profile still shows "Page not found / Sorry, this page isn't available" (second run in a row) – worth Dylan checking.
 - @emmajanepalin: no posts in the window (latest 17 Dec).
