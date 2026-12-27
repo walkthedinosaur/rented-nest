@@ -233,3 +233,4 @@
 - **Not done:** no fresh pin (1 credit). Search Console re-checks still need a browser.
 - **Instagram Story (Claude in Chrome, run by Dylan at 16:55 UTC):** catch-up for Thu 24 Dec – new-tenancy-agreement-sign Story shared to @therentednestonline only (FB Page unticked), full-size 1080×1920 via relay + click-patch, Link sticker "Check before you sign" → landlord-new-tenancy-agreement-england guide (utm_source=instagram&utm_medium=story&utm_campaign=new-tenancy-agreement-sign). Story ring verified on instagram.com. Sticker landed neatly under "Tap the link". Earlier 14:57 run had stopped because Chrome wasn't connected.
 - **Instagram publisher (cloud, Fri 25 Dec 18:40):** carousel heating-broken-christmas published, https://www.instagram.com/p/DhYcnZdjaak/. Token check OK.
+- **Instagram publisher (cloud, Sun 27 Dec 18:40):** renter-question carousel landlord-inspections-how-often published, https://www.instagram.com/p/DhdmQH9FuEE/. Token check OK.
