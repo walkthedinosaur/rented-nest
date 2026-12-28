@@ -243,3 +243,4 @@
 - **Traffic (GoatCounter):** yesterday (Sun 27 Dec) 1 visit, 0 click events. 21–27 Dec: 17 visits, 0 click events. Referrers: direct 10, Google 5, l.meta.ai 1. Top pages: rent-in-advance 3; command-strips, cover-magnolia-walls, home 2 each.
 - **Growth action:** command-strips-rented-flat-uk (a top-visited page, Search Console pos ~5.8): added a post-Christmas / January move-out line and a "Quick picks" strip with four Amazon buttons above the fold (no prices claimed; Ad disclosure is already sitewide on the page), "Updated December 2026". No new pin (credits 1).
 - **Not done:** no fresh pin (credits); Search Console re-checks need a browser.
+- **Instagram publish (28 Dec):** decorations-down-deposit carousel – https://www.instagram.com/p/DhgLRngmlWh/
