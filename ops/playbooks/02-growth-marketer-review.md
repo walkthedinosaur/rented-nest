@@ -7,6 +7,8 @@ Output: ops/reports/growth-YYYY-MM-DD.md with a numbered plan the Tue/Thu/Fri ru
 items (e.g. #7 welcome emails, #9 community answers) done and ticked.
 
 ## A. Read
+0. Duplicate guard (added 28 Dec 2026): if ops/reports/growth-*.md already exists dated within the last 2 days, don't re-measure.
+   Write a short growth-YYYY-MM-DD.md that points to it and copies its remaining plan items, commit, stop.
 1. Read 00-standing-context.md, ops/plan/growth-plan-2026q4.md, last week's growth review and the latest ceo-*.md
    (its focus-metric recommendation, if any, goes into this week's plan).
 2. Read 05-plan-register.md and list every OPEN item owned by GROWTH that is due by next Sunday. Do them in this run.
