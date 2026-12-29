@@ -96,7 +96,7 @@ Status: [ ] not started · [b] brief written · [x] published. Volumes not verif
 - [x] small bedroom storage ideas uk / wardrobe storage ideas for small bedroom (no drilling) → /guides/small-bedroom-storage-no-drill-uk.html (published 15 Dec 2026, growth review 13 Dec, register #125)
 
 ## Sunday growth + SEO run 20 Dec (cloud; Search Console not read)
-- [b] should landlord pay for dehumidifier (brief landlord-pay-for-dehumidifier-england.md) – SERP: blogspot copies, old MSE threads, Meaco blog. Best gap so far; £100+ purchase.
+- [x] should landlord pay for dehumidifier – live 29 Dec 2026 (brief landlord-pay-for-dehumidifier-england.md) – SERP: blogspot copies, old MSE threads, Meaco blog. Best gap so far; £100+ purchase.
 - [x] can i ask landlord to remove / replace furniture (brief replace-landlord-furniture-furnished-flat-england.md) – SERP: Irish Times, old forum threads, Shelter near-misses. – PUBLISHED 24 Dec 2026
 - [b] hotel style bedroom rented flat (brief hotel-style-bedroom-rented-flat-uk.md) – Pinterest-led; publishers own the Google results.
 - Skipped 20 Dec: "dehumidifier or heated airer" as a page (Ideal Home, Currys, Which? ×5 own it), "washing machine broken landlord responsibility" (Shelter, Citizens Advice, NRLA own it).

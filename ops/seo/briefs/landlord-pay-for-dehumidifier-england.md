@@ -1,5 +1,5 @@
 # Brief: Should my landlord pay for a dehumidifier? (England, renter's side)
-Written: 2026-12-20 (Sunday growth + SEO run) · For: Tue 29 Dec content run · Status: UNWRITTEN
+Written: 2026-12-20 (Sunday growth + SEO run) · For: Tue 29 Dec content run · Status: WRITTEN 29 Dec 2026 – /guides/landlord-pay-for-dehumidifier-england.html
 Suggested slug: /guides/landlord-pay-for-dehumidifier-england.html · Label: Damp & condensation · ads: yes ("Ad" disclosure)
 
 ## Target query
