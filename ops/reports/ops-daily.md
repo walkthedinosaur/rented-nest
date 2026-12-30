@@ -244,3 +244,12 @@
 - **Growth action:** command-strips-rented-flat-uk (a top-visited page, Search Console pos ~5.8): added a post-Christmas / January move-out line and a "Quick picks" strip with four Amazon buttons above the fold (no prices claimed; Ad disclosure is already sitewide on the page), "Updated December 2026". No new pin (credits 1).
 - **Not done:** no fresh pin (credits); Search Console re-checks need a browser.
 - **Instagram publish (28 Dec):** decorations-down-deposit carousel – https://www.instagram.com/p/DhgLRngmlWh/
+
+## 2026-12-30 (Wed – Daily operator, cloud, unattended)
+- **Scheduled tasks:** nothing is suspended for device_absent. Everything disabled has no suspension reason (switched off by hand 27 Dec: Instagram Story links, Wed SEO cloud, Instagram reminder and comment drafts, Site #2 tasks, one Automation engineer copy) – left as is. Story slots missed while that task is off: Sun 27 Dec (landlord-inspections-how-often) and Mon 28 Dec (decorations-down-deposit). Last runs of the tasks seen all succeeded.
+- **Website:** /, /links, /social/ all 200 (3 random guides not re-checked this run). Build OK (57 pages, 49 guides).
+- **Pinterest (1658314):** 0 failed, 0 missed; queue starts Wed 30 Dec 10:10 UTC and runs to mid-Jan (first 5 read; earlier log to 17 Jan). **Credits 1 of 300** (resets ~11 Jan) – nothing scheduled, flagged as before.
+- **Instagram:** Wed 30 Dec (Reel day), Fri 1 Jan january-sales-rented-flat, Mon 4 Jan small-bedroom-wardrobe-storage: slides, caption, story and reel all present → covered.
+- **Traffic (GoatCounter):** yesterday (Tue 29 Dec) 3 visits (direct 3? referrers: direct 3, Google 2), 0 click events. 23–29 Dec: 18 visits, 0 click events. Top pages: guests-staying-over 3; replace-landlord-furniture, command-strips, rent-in-advance, home 2 each. Referrers: direct 10, Google 6.
+- **Growth action:** guests-staying-over-rented-flat-england (top page of the week, still Christmas-worded): title and lead now seasonally neutral/New Year, and a "Quick picks" strip with 3 Amazon buttons (air bed, folding guest bed, vacuum bags – all already on the page) above the first section. No prices, no new claims; "Last reviewed" date left at 10 Dec (legal content not re-checked).
+- **Not done:** no fresh pin (1 credit); Search Console re-checks need a browser.
