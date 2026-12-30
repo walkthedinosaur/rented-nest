@@ -250,6 +250,6 @@
 - **Website:** /, /links, /social/ all 200 (3 random guides not re-checked this run). Build OK (57 pages, 49 guides).
 - **Pinterest (1658314):** 0 failed, 0 missed; queue starts Wed 30 Dec 10:10 UTC and runs to mid-Jan (first 5 read; earlier log to 17 Jan). **Credits 1 of 300** (resets ~11 Jan) – nothing scheduled, flagged as before.
 - **Instagram:** Wed 30 Dec (Reel day), Fri 1 Jan january-sales-rented-flat, Mon 4 Jan small-bedroom-wardrobe-storage: slides, caption, story and reel all present → covered.
-- **Traffic (GoatCounter):** yesterday (Tue 29 Dec) 3 visits (direct 3? referrers: direct 3, Google 2), 0 click events. 23–29 Dec: 18 visits, 0 click events. Top pages: guests-staying-over 3; replace-landlord-furniture, command-strips, rent-in-advance, home 2 each. Referrers: direct 10, Google 6.
+- **Traffic (GoatCounter):** yesterday (Tue 29 Dec) 3 visits (referrers: direct 3, Google 2), 0 click events. 23–29 Dec: 18 visits, 0 click events. Top pages: guests-staying-over 3; replace-landlord-furniture, command-strips, rent-in-advance, home 2 each. Referrers: direct 10, Google 6.
 - **Growth action:** guests-staying-over-rented-flat-england (top page of the week, still Christmas-worded): title and lead now seasonally neutral/New Year, and a "Quick picks" strip with 3 Amazon buttons (air bed, folding guest bed, vacuum bags – all already on the page) above the first section. No prices, no new claims; "Last reviewed" date left at 10 Dec (legal content not re-checked).
 - **Not done:** no fresh pin (1 credit); Search Console re-checks need a browser.
