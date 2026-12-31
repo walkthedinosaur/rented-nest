@@ -254,3 +254,4 @@
 - **Growth action:** guests-staying-over-rented-flat-england (top page of the week, still Christmas-worded): title and lead now seasonally neutral/New Year, and a "Quick picks" strip with 3 Amazon buttons (air bed, folding guest bed, vacuum bags – all already on the page) above the first section. No prices, no new claims; "Last reviewed" date left at 10 Dec (legal content not re-checked).
 - **Not done:** no fresh pin (1 credit); Search Console re-checks need a browser.
 - **Instagram publish (Wed 30 Dec, Reel):** decorations-down-deposit Reel https://www.instagram.com/reel/DhlUeGVBxdM/
+- **Instagram publish (Thu 31 Dec, renter question):** replace-landlord-furniture https://www.instagram.com/p/Dhn5WODpErF/
