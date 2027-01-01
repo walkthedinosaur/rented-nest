@@ -255,3 +255,12 @@
 - **Not done:** no fresh pin (1 credit); Search Console re-checks need a browser.
 - **Instagram publish (Wed 30 Dec, Reel):** decorations-down-deposit Reel https://www.instagram.com/reel/DhlUeGVBxdM/
 - **Instagram publish (Thu 31 Dec, renter question):** replace-landlord-furniture https://www.instagram.com/p/Dhn5WODpErF/
+
+## 2027-01-01 (Fri – Daily operator, cloud, unattended)
+- **Scheduled tasks:** nothing is suspended for device_absent. All disabled Rented Nest tasks (Instagram Story links, Wed SEO cloud, comment drafts, reminder, one Automation engineer copy, Site #2 content bank) have no suspension reason – switched off by hand 27 Dec – so not re-enabled. Story slots missed while it is off: Sun 27 Dec, Mon 28 Dec and Thu 31 Dec (replace-landlord-furniture has no Story); today's january-sales-rented-flat Story would also be missed. Last runs of all tasks seen succeeded. Only part of the (very large) list was paged, but every disabled task was read.
+- **Website:** /, /links, /social/ and 3 random guides (landlord-pay-for-dehumidifier, deposit-not-protected, ask-landlord-for-a-pet) all 200. Build OK (59 pages, 51 guides).
+- **Pinterest (1658314):** 0 failed, 0 missed (30 Dec–1 Jan). Queue read: 8 pins from Fri 1 Jan 10:10 UTC to Sat 2 Jan ~12:30 UTC; earlier log says it runs to mid-Jan. **Credits 1 of 300** (resets ~11 Jan) – nothing scheduled, flagged as before. Tailwind ends 12 Jan; RSS feeds take over.
+- **Instagram:** Fri 1 Jan january-sales-rented-flat, Mon 4 Jan small-bedroom-wardrobe-storage, Fri 8 Jan condensation-every-morning all have slides, caption, story and reel. Wed 6 Jan is a Reel day (change-locks-rented-flat carousel 7 Jan has its reel already) → covered.
+- **Traffic (GoatCounter):** yesterday (Thu 31 Dec) 5 visits, 0 click events. 25–31 Dec: 19 visits, 1 click event (amazon-first-flat-essentials-checklist-uk, 25 Dec). Referrers: direct 10, Google 5, Instagram 1, chatgpt.com 1. Top pages: home 4; replace-landlord-furniture, guests-staying-over, first-flat-essentials, disclosure 2 each.
+- **Growth action:** first-flat-essentials-checklist-uk (the only page with a click event this week): added a "moving in this January" line linking rent-in-advance rules, the new tenancy agreement guide and the January sales picks; "Updated January 2027", updated: 2027-01-01. No new prices or claims.
+- **Not done:** no fresh pin (1 credit); Search Console re-checks need a browser.
