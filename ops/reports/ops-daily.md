@@ -264,3 +264,4 @@
 - **Traffic (GoatCounter):** yesterday (Thu 31 Dec) 5 visits, 0 click events. 25–31 Dec: 19 visits, 1 click event (amazon-first-flat-essentials-checklist-uk, 25 Dec). Referrers: direct 10, Google 5, Instagram 1, chatgpt.com 1. Top pages: home 4; replace-landlord-furniture, guests-staying-over, first-flat-essentials, disclosure 2 each.
 - **Growth action:** first-flat-essentials-checklist-uk (the only page with a click event this week): added a "moving in this January" line linking rent-in-advance rules, the new tenancy agreement guide and the January sales picks; "Updated January 2027", updated: 2027-01-01. No new prices or claims.
 - **Not done:** no fresh pin (1 credit); Search Console re-checks need a browser.
+- **Instagram publish (Fri 1 Jan, 18:40 UTC):** january-sales-rented-flat – https://www.instagram.com/p/DhqeFffjxib/
